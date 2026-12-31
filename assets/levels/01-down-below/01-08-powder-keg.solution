@@ -1,0 +1,33 @@
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+r12 d r6 d2 r3 d10 l4 d r12 d r2 d2 r9 u r2 u
+r2 d l .2 l3 u3 r6 d r2 u r36 d r8 d7 l4 d
+r4 d3 l4 d2 l8 u2 l2 u l8 d2 l22 d l7 u2 l14 d
+l3 d l6 d r4 u3 l5 u l5 d2 l11 d3 r4 d l5 u7
+l r u5 r6 d r2 u2 r3 u l u5 l r u2 r u
+r u4 l2 u l3 u3 r d r7 u r7 d r2 d r3 d8
+r d r5 u .6 r2 u2 r u4 l u l u2 r u l
+d l3 u d l .6 r2 d r7 d r .12 r5 d6 r4 d
+r2 u3 r u d r6 u6 l3 d2 u4 l2 d r5 d6 r d4
+l2 d4 l2 r d2 r8 d2 r2 u2 r u5 l4 r8 u4 r u
+r u r u3 l2 d r2 d r2 d2 r d2 r3 u2 r u
+r u3 l2 u2 r .2 l4 u .6 r5 d2 r3 d8 l r6 u
+r4 d r u3 l d5 r d r d2 .6 l d9 r d2 .12
+u l u l3 d2 l3 d r5 d2 u2 l u3 r u6 .6 u2
+l8 u2 l6 d3 l4 d2 l2 u2 l3 d2 l d3 .6 r2 d3 r
+d5 r5 u4 r3 d3 u r u2 .6 l4 u l8 d2 l10 d r
+d3 r l7 u l11 d r2 u7 r4 u2 d2 l5 u l u2 l6
+u l5 u5 l13 u3 l3 u r4 d7 l d4 l6 d3 r4 d r
+.33 r3 d2 r .3 l d r6 u3 r12 u12 r u2 l d8 r8
+d4 r d r3 d5 r d2 r d2 r4 l2 d r2 l5 u2 r
+u r19 d5 r d2 r4 d r3 d r3 d2 r6 l2 d r2 .3
+l13 u4 l5 d l d l14 d l15 u l u2 l4 d l13 u
+l16 d3 l4 d3 r4 l2 d r2 l4 d3 r2 d r4 d2 .6 l6
+u9 r6 u2 r u3 r8 d14 r11 u2 r4 u6 d r2 d r3 d3
+r d r2 u r4 u7 l u3 r2 u2 .6 d2 r4 u4 l u2
+d r d5 r3 d2 r d r3 d3 .6 r2 u r2 u r u5
+d r2 u3 r3 d r2 u d3 r .6 l u4 l r2 l d2
+r4 d3 r d u2 r3 d2 r l u2 r2 u2 r7 u r d
+r u l2 d4 l d6 r7 u d l13 d2 l3 u d r d
+r4 d3 u9 l u4 l u3 l u4 .6 l3 u2 l9 d l18 d
+l2 u l5 d2 l3 d2 l d3 r5 d . u l5 d l d
+l2 d l d10 . d

@@ -1,0 +1,11 @@
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+d9 r8 R l u2 r7 D l u3 r2 u2 r29 d4 l3 d3 L
+u3 r2 u2 r u3 r9 d2 r3 d5 r4 d R u l2 d l3
+L u r u2 r3 u6 l4 d l6 d l5 d3 l d l2 d2
+l7 d r u r3 d R r3 u3 r2 u2 r u2 r4 D l15
+D l15 d2 r R d3 l2 d l D u l12 u3 l3 d6 u
+d18 L r u7 r3 u r u2 l3 U r3 u r u r u3
+U d r7 d r d2 r7 u r u r2 d2 r8 d7 l3 L
+d D u l2 L r7 R D u3 r5 R u l5 . l u
+l u4 r17 d2 r2 u r u5 r4 u l5 u l2 d2 l L
+d9 r R d r3 d3 r6

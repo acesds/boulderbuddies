@@ -1,0 +1,72 @@
+# Pack 3, level 7: Shhh! Ten dwarfs sleep beside full chests (20 gems each). Whatever makes a noise within
+# 8 tiles wakes them: rocks landing, explosions. Digging and falling gems are quiet.
+# Eight bedrooms, and the cave in the middle, where noise hardly reaches anybody. Along the top:
+#  - loose rocks over gems: dig two rows below the lowest gems and everything stays up. Under the rock by the
+#    right-hand way in, it doesn't
+#  - a chest walled in with bricks: only the dynamite gets you in, and he hears that
+#  - a dwarf lying across the only way to his chest: wake him with a rock, let him walk off to the gems, then
+#    go in. The way out is the rock at the end, if you've dug out the dirt behind it
+#  - beetles running round the bed. Rocks are waiting for them, but they're loud
+# Along the bottom: bombs round the bed; two dwarfs and a red door; a heap of rocks over a chest with two
+# owners; a blue door. The blue key is in the middle, the red one in its own room
+# Rocks hang over the two dwarfs' bed: go in between them, and be gone when the last one drops. By the heap,
+# too, the rocks beside the way are loud
+#  - nothing done at all, everybody sleeps on and no gem gets collected
+name    = Shhh!
+name_de = Pssst!
+hint    = The dwarfs are asleep: help yourself to their chests! But falling rocks and explosions wake them up. In the middle you can be loud.
+hint_de = Die Zwerge schlafen: Bedien dich an ihren Truhen! Aber fallende Felsen und Explosionen wecken sie auf. In der Mitte darfst du laut sein.
+quota   = 300
+dwarfs = asleep
+chest_gems = 20
+dwarf_anger = 15
+termites = sideways
+surprise = *.*/.d./*.*
+
+map:
+################################################################################
+################################################################################
+##....o.o.o.o.o..#####.....*...*.....#####..*........*..o######..*.o..n...o.*.##
+##....*.*.d.d.u..#####..o.........o..#####.############..######...............##
+##...............#####..*..#####..*..#####.ndud    D  G .######.L            .##
+##..o.o.o.o.o....#####.....= uC#.....#####.####C#######..######. ########### .##
+##..*.*.*.d.d. CD#####.D...#####...!.#####...#####......o######.  D *d*u*  Y .##
+##.............o######...............#####..*...*...*....######. ####C###### .##
+##...............#####.......o.......#####...........o...######.    ###     L.##
+##..############.#####..*..........*.#####.o....o....*...#######oooo...      ###
+##...............#####.....n...n.....#####.*....*........######...............##
+##.n..*..d..*..n.#####....*.....*....#####...n......n....######.#############.##
+##......   ......#####......   ......#####y.....   ......######......   ......##
+######### ################### ################### #################### #########
+#########.###################.###################.####################.#########
+#..*........n*........o..*........ ......o......... *...d..o.....*o.....*o.....#
+#................o........ o.........o. .......o....d...@*...**.@.......@......#
+#..o....  ...... ......*....o.o. ..... ...o. .n... ... ...............o....*..n#
+#.. **     o       o ...                 ...    F         L.. L       T    .*..#
+#... ... ... ........o....... . ....  ...*......d* .*. *............ ......o ..#
+#....o.....o .o... .......o ...F.!*.. .. ..o..... T......n..!.....o. ... o.....#
+#     .. .o. ......o........o.. ...o .*.......o... ...o.....* *...o.  .........#
+#     ...... ...L.n....... .. .  *.......o.......* ...........*.....  .L..     #
+# 21                 .n.*               N...N             N..        o        X#
+#     o.. .. ...............!.. .......*.......... ...*..........d.. ..... *   #
+#     ....*. d..o.*............ ..o............... .......*......*.. ..........#
+#.... ...... .........o........ ........o...*. .   .....* .... ..... ...n......#
+#....*               ...            N    ...     o         ..       T    F ..*.#
+# ..o..... ..*..n..n .. ...*... .......n.o......o. ........o.. . ......*...  o.#
+#.......... ..! ..... ................. ....!o..... ....o ... . .d...........b.#
+#....*......n.........n.... ........*......*.* ......n......o.......n.........o#
+#########.###################.###################.####################.#########
+######### ################### ################### #################### #########
+##......   ......#####......   ......#####......   ......######......         ##
+##.*.####.####.*.#####.##########.*..#####.*.....o.....*.######..o...o...o...N##
+##........@@@@...#####..*...o.oo.....#####......ooo......######..*...d...*... ##
+##...............#####...............#####.d...ooooo...d.######.............. ##
+##...#####.......#####... D C D    ..#####.o..ooooooo..o.######.###########.. ##
+##.@.#CD #.! .@..#####...######### ..#####...............######.#uu*     .#.o ##
+##...#. .#.......#####.......#uu R ..#####.D..###R###.D..######.#C*   D   B . ##
+##.d.##.##..d..@.#####.n.....#dd #...#####.....#.C.#.....######.###########.. ##
+##...............#####....o..#####.n.#####..*..#. .#..*..######...o.....o...o ##
+##.@..u..u...@...#####....*.......*..#####.....##R##.....######...*.....d...* ##
+##..*...... ..*..#####.r.....!.......#####..n....u....n..######.n....g....n.. ##
+################################################################################
+################################################################################

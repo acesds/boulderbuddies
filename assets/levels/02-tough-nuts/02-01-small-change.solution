@@ -1,0 +1,20 @@
+# The yard's gems; stones to the edge of their holes, nuts cracked, plugs dug out;
+# the run; the diamonds on both walkways, then those in the hall, and out.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+r5 d r d r3 d l r4 d r2 d l r3 d r3 u
+r4 u4 l3 d2 l4 u4 l d2 r d2 r3 u r3 u r7 d
+l r d2 r3 d l r10 u3 r3 d l r3 d r3 d l
+r u2 r10 d l r u4 r2 d r4 d r2 d l2 d l3
+u r u l4 d l7 u l10 d2 l8 u2 l4 u l6 d l
+d2 l11 d2 l12 d4 r4 d r l u l2 d r2 u r9 d
+r l u l2 d r2 u r2 d r4 u r3 .4 r3 d r
+l u l2 d r2 u r6 d r4 u r2 d l2 r5 u r3
+.4 r6 d r l u l2 d r2 u r2 d r5 u r2 d
+l u r5 d u l2 d r u r5 d u l2 d r u
+r2 d r2 d3 l6 D l8 D l4 D l12 D l6 D l6 D
+l9 D l3 D l9 D l6 u3 r5 u r5 d2 L u r4 u
+r7 d2 L u l2 r7 u r5 d2 L u2 r4 d l u r8
+d2 L u l2 u r6 d2 L u r4 u r7 d l r6 u
+r d r3 .8 r3 d6 l14 r14 u3 l69 d8 r27 d4 l2 r2 u4
+r6 d2 r2 d r3 u3 r d r2 d2 r5 d u4 r5 d l12
+d l6 d l7

@@ -1,0 +1,71 @@
+# Tutorial 5: boom boom boom! An explosion destroys everything around it (but
+# bedrock), so stand two steps away. A bomb or a creepy crawly caught in a blast
+# goes off too, and a Glimmerbug bursts into gems. A falling bomb goes off where
+# it lands.
+#  - pick up the dynamite. Press the button on its own to light a stick where you
+#    stand, then get out of the way
+#  - a Glimmerbug on a loop: a boulder sits on a plug of dirt over a short shaft.
+#    Reach for the plug from beside it as the bug comes along the top. There are more
+#    of these traps further on, some with a bomb instead: then step back at once!
+#  - nut presses: a boulder, a plug and a nut in a column. Reach for the plug
+#  - the first vaults: blow their walls open with dynamite
+#  - the vault below: push the bomb off its ledge; it explodes where it lands
+#  - the long vault, wrapped in bombs: let a boulder drop on them. The chain runs
+#    all the way round
+#  - the red key is locked in a vault: blow your way in
+#  - the gallery at the top right: two Glimmerbugs, a boulder trap and a bomb trap
+#  - the yellow key is under the gallery, at the end of a tube of bombs
+#  - behind the red door, the moth vault: two Flutters circle a vault of diamonds.
+#    One that goes off beside it breaks it open (dynamite does, too)
+#  - the Flutter fuse: push the boulder into the Flutter's shaft and step back.
+#    The Flutter's blast sets off the zigzag of bombs beside it, and they break
+#    the vault behind them open
+#  - the barracks: Glimmerbugs marching up and down on floors of bombs. Light a stick
+#    by a floor and run! The second floor runs all the way to the vault with the
+#    green key
+#  - the low gallery under the second barracks: three Glimmerbugs, two boulder traps
+#    and a bomb trap
+#  - boulders in a low tunnel: too heavy to push two at once. Blow up the first,
+#    then push on into the room
+#  - a Glimmerbug in a cage under a bomb: reach for the dirt under the bomb and
+#    step back
+#  - the way out is behind the yellow and the green doors
+name  = Boom Boom Boom!
+name_de = Bumm Bumm Bumm!
+hint  = Pick up dynamite, then press Shift/Fire on its own to light it. Stand two steps away! A falling bomb goes off where it lands.
+hint_de = Nimm Dynamit, dann drück nur Shift/Feuer, um es anzuzünden. Geh zwei Schritte weg! Eine fallende Bombe explodiert, wo sie landet.
+quota = 140
+
+map:
+################################################################
+#12  !!!!!!!!...=====...........o..o*................o....@.. o#
+#    ...........=*d*=.o.o........!......o...======.....*......o#
+#    ...=====...=====...o.!.o.o n*.n....o. .=*d r=... .... ...*#
+#.......=*d*=.........n.o...........o...o.*.======  L         .#
+#..o..o.=====............... .......o...o.........         L  .#
+#. ..........@ ...o...@@@@@@@@@@@@@.o. ...====================.#
+#. ... ......#  ..o...@===========@.o.. ..=@@@@@@@@@@@@@ ** y=.#
+#..      ..... .......@=* d * d *=@...   .====================.#
+#.. .... ...======....@===========@... *............ .........o#
+#.. L    ...=*d**=....@@@@@@@@@@@@@. .......o....o.. . .. ..*..#
+#...........======......................... .... .... .... ...n#
+########################################R#######################
+#  .......  ....... *.......  ...o...o . ......!.... .... ..o..#
+#..o....  .......  .......  .................  !.#########....*#
+#...=========================.... ... .... o. .. o @.=   #..  .#
+#.. =  L    L    L    L     =..         .  .o....# .@=   #. ...#
+#.o @@@@@@@@@@@@@@@@@@@@@@@@@ . ======= ...n...  # @.= * #.o.o.#
+# .............................F=d*d*d= ......  .#F.@=*d*#.....#
+#...#####################  .... =======F... o  ..# @.=*.*#.n.n*#
+#.*          o  o o    .#.. ...         .   . ...# .@=*d*#.. ..#
+#.. ########### .....*..#...................n....####=####.....#
+#  .########### .*d*.**.#...o ============================.....#
+# ..########### #########.  o.=  L    L    L    L    L   ======#
+# . ...#@#..... *. .. .. o. ..@@@@@@@@@@@@@@@@@@@@@@@@@@@=*  g=#
+#........###.  ......  o....n............................======#
+#######. ..# ...o..   ...o...  .o......o....@...o..............#
+##  G #.L..#......  . ....*. .........................  d......#
+##  # #....# .. n  .. .. n. ..... ..... .... ... ..... .....  d#
+##X # Y ###.    .......  ......   ..    L         L  !.... . ..#
+###########.. .......* .............          L     ....!  ....#
+################################################################

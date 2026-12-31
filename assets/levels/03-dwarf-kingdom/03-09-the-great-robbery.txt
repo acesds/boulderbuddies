@@ -1,0 +1,78 @@
+# Pack 3, level 9: The Great Robbery. A town of brick houses, with everybody awake and at work. The chests are
+# behind yellow doors: the dwarfs have keys and fill them, buddies blast their way in, and the hole is open to
+# furious dwarfs, too. So the way out has to be there before you rob
+#  - the yellow key is in a bedrock closet right of the start, behind a red door and under a crumbling wall. The
+#    red key is on the far right, between the upper and the lower street. With the yellow one it's the safe way in
+#  - three vaults have a rock shaft on the side where you blast: a crumbling wall high up, the cell beside the
+#    chest, and lava below, so it never fills up. Watch for a gap, step in, rob, step out. The dwarfs' aisle is on
+#    the other side of the chest, and calm dwarfs don't go under crumbling walls
+#  - the first version had the dwarfs asleep beside walled-in chests, and eleven sticks: blowing them up in their
+#    beds was the best tactic, and an easy one. Now there are eight sticks, and nobody lies still for long
+#  - top left: a shaft on the left; one lane out, with a rock on a plug of dirt over it. Reach up as you run
+#  - top middle: a shaft on the left, and a red door at the back, which furious dwarfs can't open
+#  - top right: a shaft on the right. One stick between it and the outer wall opens both. The blue key is in here
+#  - bottom left: in through the roof, between two pools of lava. A lane with bombs in its floor, for a stick with
+#    the dwarfs in it. A store with opals and the green key, behind bricks
+#  - bottom right: a rock over a bomb on top of the chest, between two pools of lava, and a green door
+#  - the market, bottom middle: a chest in the open
+#  - the strongroom in the middle: three chests, the first beside a shaft, the others from the aisle (bricks in
+#    its floor). Three dwarfs, one way in on the left, bricks in roof and floor, a blue door on the right
+#  - the exit is beside the start, so all of it has to be carried back through the town
+name    = The Great Robbery
+name_de = Der große Coup
+hint    = Blast your way to the chests, or find the yellow key. Mind the falling rocks! Make your way out before you rob: a rock to drop, a hole, a door.
+hint_de = Spreng dich zu den Truhen durch oder such den gelben Schlüssel. Achtung, Felsen! Sorg vorher für einen Fluchtweg: ein Fels, ein Loch, eine Tür.
+quota   = 300
+chest_gems = 10
+dwarf_anger = 20
+crumble_time = 3
+termites = sideways
+surprise = *.*/.d./*.*
+
+map:
+################################################################################
+#..............................................................................#
+#.                  N                   F                                     .#
+#. ....................... .......................... ....................... .#
+#. .====================.. ...=====================.. ...===================. .#
+#. .=..#%#.....====o====.. ...=..#%#....o.o..n.o..=.. ...=o..*..o.=..o.#%#.=. .#
+#. .=.*# #..*..====.====.. ...=.*# #......*.*..*..=.. ...=*..n..*.=..*.# #.=. .#
+#. .=..# #.*...            .!.=..# #..............=.. ...=........=....# #.=. .#
+#. .=.d# #.....=========.. ...=.d# #...d......*...=.. ...=.D........#### #.=. .#
+#. .=..# ####..=..*..o.=.. ...=..# ####...........=.. ...=........=. Y C =.=. .#
+#. .=..= C Y ..=.*d*.n.=.. ...=..= C Y .......... R   ...=.....D..=.####~#.=. .#
+#. .=..#~####..=..*....=.. ...=..#~####...........=.. ...=........=....###.=. .#
+#. .=..###...D.=.......=.. ...=D.###............D.=..L...=.d.n..*.=.u....db=.L.#
+#. .=..*..n..*.=..*d*..=.. ...=.......n....o.o..n.=.. ...=...   ..=....n...=. .#
+#. .====================.. ...=== =================.. ...====   ============. .#
+#. ....................... ...... ................... .......   ............. .#
+#.                                      N                                     .#
+#. ...............*..n.... .......................... .............. ...n...o .#
+#. .........!. .######d... ..###########=###########. .!.....n.... .*n.*....! .#
+#. ......n. .*o.##%###..nd ..#....*.#%#   ....*....#. ...o....n.n...... .d..* .#
+#.        *.*.. ## ###o... ..#.*....# #..n..n..D.*.#. .*.. .d* .... r... .... .#
+#.       *.....d## ### .oo ..#..o...# ######.......#. ..*. ...n.*.....n..o... .#
+#. 21    .*....### ### o.. ..#......= CCC##...o....#. ............n....o .... .#
+#.       n.*..  R   y#n..           #~#   Y        B  nd...... ...o.......... .#
+#.       ... o..##~###..** ..#......###===#........#. ...o...*.*.n.......n... .#
+#.X      .no...o######...  ..#..o..............o...#. ..*.................... .#
+#.       ....*...no*....n. ..#.*......u..D.u...D.*.#.  ...o.... *...*..  ..*n .#
+#. .......n * .. ....*...n ..#....*....d.d....*....#. ..........*... ..o...   .#
+#. ......n!..o *.   o  o.. ..###########=###########. .!n.o......o.o* @n.o... .#
+#. .............*nn. *..o. .......................... ...*.......o .. ....... .#
+#.                                                               F           N.#
+#. ....................... ..!....................... ....................... .#
+#. .=====================. .......................... ..====================. .#
+#. .=.*.....*.=..o.o.o..=. ......n..n...o...n..n..... ..=..n..h...o...n..h.=. .#
+#. .=.#~#.#~#.=..*.d.*..=. .............*............ ..=..*..*.......*..*.=. .#
+#. .=.###=###.=.........=. ......n.D...n.n..D..n..... ..=......D.. ....D...=. .#
+#. .=..##C Y .===========. ........n..*...*..n....... ..=.....#~#. .#~#....=. .#
+#. .=..######              !.....n............n...... ..=.....###=@=###....=. .#
+#. .=.........==@==@==@==. .........d..C...d.........N..=........=C Y .....=. .#
+#. .=.d.o...*.===========. ......n............n.n.... ..=........====......=. .#
+#. .=D..*...D.=.n.u.n...=. .......n.*..D...*..n...... ..=................. G  .#
+#. .=.n....d..=..*.h.*.g=. ......n....n..n...n.n..... ..=.d.n..*..d..*.n.d.=. .#
+#. .=====================. .......................... ..=======   ==========. .#
+#. ....................... .......................... .........   ........... .#
+#.             F                                                              .#
+################################################################################

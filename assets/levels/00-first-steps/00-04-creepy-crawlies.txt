@@ -1,0 +1,55 @@
+# Tutorial 4: creepy crawlies. Enemies can't dig: they only move through the
+# open cave. Glimmerbugs keep a wall on their right, Flutters (the moths) one on
+# their left, so they follow the dirt round and round. Touching one is deadly,
+# but reaching towards one is safe. And they can't go through doors.
+#  - the start: the Glimmerbug runs round its pillar. Stand in the pocket beside
+#    the dirt under the boulder, and reach for it as the bug comes along the top:
+#    it bursts into gems
+#  - a Flutter flies up and down the shaft beside a vault. Push the boulder into
+#    the shaft: it lands on the Flutter, which explodes, and the blast breaks the
+#    vault open. The red key is inside
+#  - behind the red door, the bug hall: Glimmerbugs and Flutters roam free,
+#    along whatever dirt they find. Every tunnel you dig changes their way, so
+#    watch them. The gems and the yellow key are out there among them
+#  - behind the yellow door, the cavern: two Glimmerbugs run laps under its
+#    roof. Stand in a pocket beside a plug, wait for a bug, reach for the plug and
+#    step back. When the cavern is empty, dig in through the dirt door in its left
+#    wall: the green key is in the middle
+#  - behind the green door, the moth garden, and the way out
+name  = Creepy Crawlies
+name_de = Krabbelgetier
+hint  = Enemies follow the walls and can't dig. Touching one is deadly, reaching towards one is safe. Drop boulders on them.
+hint_de = Gegner laufen an den Wänden entlang und können nicht graben. Berühren ist tödlich, nach ihnen greifen nicht. Lass Brocken auf sie fallen.
+quota = 60
+
+map:
+################################################################
+#12  ..*...  ... . .   R  ... ...  ....  .....  ... ....  .... #
+#  ..... ...o....#######  *.. ..   ..o.   ..*.   .   .o.   ..  #
+# ..   .o. ..   o ###### *.   .     *..    ...       .*.  * .  #
+#..   .....   ..# =   ##..          .            .  L .   .    #
+#..##### #####..# =   ##.    ...         ... F         ..      #
+#..#         #..# =   ##    .o*.   o.   .*...   *.o.  ...o     #
+#..# .*..... #..# =   ##   ......  .*.   .d.   ......  .y.     #
+# *# ....... #..#F= r ##    ...     .     .      ..    ..      #
+#..# ...*... #*.# =   ##  *        ...        o      *         #
+#..# ....... #..# =   ## ...  .o.  L.   ..o.  ...   ...  ..    #
+#.*#      L  #..# =*d*##  .  ....      .....   .   ..*o.  . F  #
+#..###########..# =*.*##     ..**   ..  ...  ....   ...  ...   #
+#.. . .. .*. ...########.......... .......... ........ ....... #
+#############################################################Y##
+#...  ...  .    ..   .   ..  .  #   ..  ..   ..  .  ..   .    .#
+# .*   .   ..  .    ...   .     G........#o#......#o#..........#
+#  .  .   .*.  .   .*.   ..  .. #  .*.   .o..   * .o.   .   .  #
+#      .   .    ..  .   ...   . #..............................#
+# ..  ...     .o.      o  .   . ##.####### ######## ############
+#  .   .  . F  .  ..   .d.      #..#                    L   ####
+#      .  ..       .    .   ..  #..# ...........d.......... ####
+# ..  ...  .   .*.L  .     .*.  #..# .....*................ ####
+#  .   .      ...   ...  .  .   #... ..........g........... ####
+#  .      o. .  .    .  ..   .  #*.# ................*..... ####
+# .*.  .  .     ..  .*. F.   .. #..# ...................... ####
+#  X  ...   .*.   .  ..    ...  #..#   L                    ####
+#        .  ...  .  ..   .  .   #..#############################
+####  ..   .....    ...  ..   ..################################
+################################################################

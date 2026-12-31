@@ -1,0 +1,62 @@
+# Pack 2, level 1: Small Change. One set of prism walls, and it works only once, for
+# 25 seconds: boulder -> emerald -> diamond -> boulder. So a stone has to fall through
+# exactly two walls, an emerald through exactly one. The run itself takes about 17
+# seconds, but only if everything is ready before the first thing falls.
+#  - the yard: dirt, rocks and nuts (eight presses: dig the dirt out between boulder
+#    and nut from the side)
+#  - the gallery (rows 12 and 13): seven stones to push into holes, three emeralds on
+#    a cap of dirt over a hole (step into the pocket beside it and reach for the cap;
+#    walking into the emerald gets 1 gem instead of 3), and two nut presses: the boulder
+#    in the ceiling cracks the nut, rolls off to the left if the dirt there is gone, and
+#    is a stone for the next hole
+#  - the walkway below (row 16): a plug of dirt under every hole. Dig it out under the
+#    stones' holes, so they fall through both walls in one go; leave it under the
+#    emeralds' holes, so the diamonds stay up there
+#  - the east side has three walls: the second walkway's plugs (row 20) stop the
+#    diamonds there. Two shafts are crooked, without plugs: a stone comes out as a stone
+#    and cracks the nut below, 1 gem. The stones stand between the holes, so choose.
+#    The third one can go into the good hole too, but only once the first diamond is off
+#    the plug, or there's no room for it
+#  - the hall: the diamonds from the stones, more nuts and rocks, the exit
+# The machine makes 43 gems (45 with the third eastern stone in the good hole), the yard
+# and the hall about 22 more. The same run without digging the plugs first gets 47.
+name    = Small Change
+name_de = Kleingeld
+hint    = Stone to emerald, emerald to diamond, diamond to stone! Count the walls and get everything ready: once something falls, they work for 25 seconds.
+hint_de = Stein wird Smaragd, Smaragd wird Diamant, Diamant wird Stein! Zähl die Wände und bereite alles vor: Sie wirken nur 25 Sekunden lang.
+quota   = 60
+prism   = 25
+
+map:
+############################################################################
+#...... .o..o.o.o*.== .....o...... ..==oo ........ ....==n.. .o............#
+#.12...............== no.n ...o......==.    ...o.......==......*.oo...o....#
+#.....o *.o..  ..n.==.**... o....o...==. ....o...... ..==. ....... .o......#
+#................ .==..... n .n......==........ .....n.==...o...o. ........#
+#.........n.*..o..........==..=..o...nn.o o..n....o. ..... ...==.o..n......#
+#......o..=..o......  ...*==.o.....o......n..=.o ..... .o o.n.==*...=......#
+#..............n..  o.... == ....n....o... .==*.o.n.........=.==o.....n....#
+#..............=.n.*......==.....=.o.. .....==..o.=...oo......==n. ..o.....#
+#..#########################################################################
+#..#########################################################################
+#..###################o####################o################################
+#......................................................................   ##
+#....o.. ..*..o.. .. .n...o.. ..*.. ..o.. .n...*..o.. ... .o. .o. .o. .   ##
+#..##### ##. #### ## #. ##### ##. # ##### #. ##. #### ### ### ### ### #   ##
+#..#####$##$#####$##$#$######$##$##$#####$#$###$#####$###$###$###$###$#   ##
+#                                                                         ##
+#..#####.##.#####.##.#.######.##.##.#####.#.###.#####.###.### ###.### #   ##
+#..#####$##$#####$##$#$######$##$##$#####$#$###$#####$###$###$###$###$#   ##
+#                                                      #                  ##
+#                                                      ##.### ###.### #   ##
+#                                                      ##$###$###$###$#   ##
+#                                                      #                  ##
+#                                                      #                  ##
+#  .                                                   #                  ##
+#  ....................................................#     n       n    ##
+#  .... ..n.......oo... ...o..n...........o*...... ....#...............   ##
+#  .....o.....o.n.......... X.......n *.*..........o..n#.......o.....o.   ##
+#  ...........oo....o......n ........o.....n...n*.....o... ......o........##
+#  ...........o.......o... ............. .... ... oo.....o...oo*..........##
+############################################################################
+############################################################################

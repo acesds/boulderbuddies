@@ -1,0 +1,34 @@
+# West 1, the first stones, east 1, the first run, the blue shortcut; the west ambush,
+# west 2, the second stones, back; the east ambush, east 2, the second run; the third
+# crew, up into the pyramid and its burial chamber; the strongroom, the cave, the moths,
+# and out.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+r6 d3 l u r4 u r d2 r8 u r4 u r2 d u3 r4
+d r6 d2 r u2 r u r d r2 d r4 d r d r2
+u d r3 l u2 r2 u2 r3 d3 r d r u3 r d2 l5
+d l2 u3 l8 d3 l12 d2 l9 d5 l2 u l4 d l u l3
+d l2 d l d l d2 r u r l u2 l5 d4 l u
+d r l u2 l2 d r2 u4 l u l r d2 r4 d r11
+u2 r5 d5 r19 l .6 l18 u10 r19 d9 r2 d8 l2 r5 l d
+r2 u2 r u3 r4 d2 r4 u r2 u6 l3 d r5 d4 r d2
+r d l d u8 r u l14 d l d l2 d r15 d5 l12
+d l16 d L .12 u r9 u3 l . d l15 u l . u9
+l2 d2 .5 R u .3 l2 d r2 R u .8 d r2 d13 l2
+u l d2 l d2 r u2 d r u d2 l u l u l
+d2 r u3 r4 d11 l2 u l16 d4 l u3 d3 r d r9 u
+r2 u2 r2 u d2 l5 .2 l2 u l d l u l d r6
+. r u2 r8 d4 r21 l .6 l20 u21 r .2 u2 r15 d2 r
+. d3 r2 d .3 L u .3 r2 d l2 L u .8 d l2
+d7 r2 d3 r2 u r u2 d3 l u l u l u d3 r2
+u l2 d r u l d u l2 d6 u2 r2 d3 r2 d5 l2
+r6 d r10 u7 d l9 d3 r .2 r2 u r d r u r
+d l6 . d2 l18 d L .40 u r13 u5 l2 u3 l12 . l8
+d16 r R l u .3 u15 r9 . r9 u13 d13 l10 . l8 d21
+l18 d3 l2 u8 r18 l2 u2 l3 u * . u2 l u l6 r3
+u .6 d r3 d4 l2 u l d l u l d l u l
+d u2 r7 u2 l3 u4 . d . d3 r3 d4 r4 d2 l16 d8
+r3 .2 r2 u r d r3 . u3 r9 d5 r . d r3 d
+r u r d r u r u r5 d2 l u r2 u2 r u3
+r2 . u r12 d .5 u r8 d2 .3 u .6 d3 l16 u3 l5
+.4 r . u r . d .4 l2 . d2 l2 d l5 u .
+u r

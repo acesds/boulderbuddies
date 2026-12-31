@@ -1,0 +1,63 @@
+# Pack 1, level 4: The Furnace. Two lakes of lava, a nest of Termites and pools
+# of lava in the dirt. Whatever falls in is gone: gems, monsters and
+# buddies.
+#  - the upper lake: four rocks with gems on them and a Glimmerbug circling each. There
+#    is nothing to stand on in between, but buddies don't fall. Pairs of bombs sit in
+#    the dirt over the holes in the roof: dig them loose as a bug comes past. A bug
+#    blown up over its rock showers it with gems; over the lava, they burn
+#  - the east side: loose gems and boulders between the pools, and four more Termites.
+#    The only way down. The red key is at the bottom right, and a spare stick of
+#    dynamite in the far corner of the middle room
+#  - the nest, behind the red door: a hoard with eight Termites on top of it, behind one
+#    cell of dirt. Dig it out and run back along the hall: Termites come straight at
+#    you, and into the pits of lava in its floor. Crumble walls in the roof keep
+#    dropping boulders. A stick of dynamite lies in the pit nearest the door
+#  - the lower lake, behind a brick wall: blow it open with dynamite. More gems on
+#    rocks, four Flutters round them, and the yellow key on the middle rock
+#  - the exit, behind the yellow door at the lake's far end: push the boulder into the
+#    shaft to get past it
+# The quota is meant to need the nest's hoard.
+name        = The Furnace
+name_de     = Der Glutofen
+hint        = The lava takes everything: your gems, but monsters too. Termites run straight at you, whatever is in between.
+hint_de     = Die Lava verschlingt alles: deine Edelsteine, aber auch Monster. Termiten rennen geradewegs auf dich zu, egal, was dazwischen liegt.
+quota       = 135
+time        = 180
+seed        = 1
+crumble_time = 3
+
+map:
+############################################################
+#..........*.............................................o.#
+#.12 ..............o........*.........*......*.............#
+#.........o............*..............................o....#
+#................................o..............o..*.......#
+#.*..........*...............o............od.............@.#
+#....@.@.......@.@...*...@.@...*...@.@.............*.......#
+#........*...............................o.................#
+##### # ###%### # ###%### # ###%### # ##.#.#### ######### ##
+#                                        #.  o*   * T o    #
+#                                        #.# ..   .   .  #.#
+#                                        #.#~~~~~~~~~~~~~#.#
+#   d   d     d L d     d   d     d L d  #.#~~~~~~~~~~~~~#.#
+#   #####     #####     #####     #####  #.###############.#
+#   #####      ###       ###       ###   #....... .......#o#
+#     L                   L              #.**..oo    .**.#.#
+#                                        #.......T.  ...!#.#
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#...#   .       #*#
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#*..#~~~~~~~~~~~#.#
+####################%#######%#######%#####...#~~~~~~~~~~~#.#
+#  T   T   T.                            R ..#############.#
+#T   T   T  = @                          #..@..      T     #
+#  T        = ... *   *   *   *   *   * ##....  ...*. o..o*#
+#      T    =.....#~~~#   #~~~#   #~~~# ##.@ o ..*... .....#
+#**d**d**d**=..*..#~~~#...#~~~#...#~~~#!##.. # .....     # #
+#*d**d*d**d*##############################.. #~~~~~~~~~~~#.#
+#d**d**d**d*#    F        F              #.o #~~~~~~~~~~~#*#
+#############   odd    dddyddd    ddo    #.o #############.#
+## o....... Y   ###    #######    ###    =.. = T     .....*#
+#. #..#######   ###    #######    ###    =...=       *..r..#
+## ##.o ## X#             F        F     #...#       ..... #
+#. #..# ..  #~~~~~~~~~~~~~~~~~~~~~~~~~~~~#~~~~~~~~~~~~~~~~~#
+#.d...# ###*#~~~~~~~~~~~~~~~~~~~~~~~~~~~~#~~~~~~~~~~~~~~~~~#
+############################################################

@@ -1,0 +1,25 @@
+# The first and the last lid; from the bottom hall the corks at the mouse nests and the
+# sticks from the warren; three rocks each into the two inner chutes; once the moss is in
+# the third wheel, the cut under the second neck; then wheel one, wheel two, the practice
+# cheese, the third wheel with the bugs, and out.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+d4 r8 d4 r3 l3 u5 r32 d r6 d4 r3 l3 u4 r10 d18 l10
+u2 l r d8 l2 d4 l4 .2 l2 d3 l10 u9 d3 l7 u2 r7
+u5 r6 u2 l13 r d2 l12 u2 l r d2 l14 u2 l22 r d2
+l8 u19 r20 d r5 l3 d4 r3 l3 u5 r2 .2 r6 u r2 d
+r4 d .311 r l3 d4 r3 l3 u5 r6 d l r17 d18 l17 u6
+l U u * . d r d6 .24 l14 u5 l2 u6 d l d5
+l d l u5 d l u l d4 r u2 d r u r d2
+l3 u l u l r d2 r2 d r u r u r d r
+u2 r u r l d l d2 l2 d l2 u r6 d5 r12 u5
+l2 u6 d l d5 l d l u5 d l u l d4 r u2
+d r u r d2 l3 u l u d2 r2 d r u r u
+r d r u d l2 d l2 u r6 d5 l26 u5 l2 u6 d
+l d5 l d l u4 d r d2 r2 u4 l6 d4 r u2 d
+l d u r d r u r u r d3 l u d l u
+l u2 l2 r d2 r2 d r2 u r2 u2 r u r l d
+l d2 r2 d5 r38 . u5 l2 u6 d l d5 l d l u5
+d l u l d4 r u2 d r u r d2 l3 u l u
+l u l r d r d2 r2 d r u r u r d r
+u2 r u r l d l d2 l2 d l2 u r6 d11 r3 d7
+r2 d

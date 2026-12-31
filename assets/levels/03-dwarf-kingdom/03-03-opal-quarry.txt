@@ -1,0 +1,76 @@
+# Pack 3, level 3: Opal Quarry. Only star opals survive an explosion, and the dwarfs left a quarry full of
+# bombs behind. In every vault a row of gems lies on a row of bombs: a blast anywhere on the bombs leaves
+# just the opals, the clever way in gets everything.
+#  - top left: a bomb in the wall, or a back door through a den of Termites
+#  - top right: two vaults linked by two sticks of dynamite in the tunnel. Take those first, and each
+#    can be opened from its far side. Under the left one is lava: blow it up, and even the opals are lost
+#  - left: two vaults with one bomb in the wall on one side, and two bricks (two sticks) on the other
+#  - right: push the rock down onto the bomb, or fetch the red key from the Nibbler in the pit
+#  - top middle: a hard nut under a shaft, for two rocks (take the gems first), and one under a crumbling
+#    roof, which cracks it by itself but never stops dropping rocks. Get its opal out from below
+#  - the pit: rocks hidden in quicksand over gems, and two crumbling beams that rain rocks into lava
+#  - moss drips across the tunnels, into drains of lava. It kills buddies, monsters and dwarfs
+#  - the long fuse: light it at the far right, then run back. Bombs pass a spark on as fast as a buddy
+#    runs, the ceiling comes down behind it, and with it opals (what lands in the lava is lost). It also opens the exit
+#  - the safe way to the exit: the blue key, at the end of the Nibblers' corridor at the very bottom
+#  - three dwarfs clear the loose gems into a chest at the top, and come for those in any vault you open.
+#    With all the vaults shut there's no more than about 120 in it, so robbing it alone isn't enough
+name    = Opal Quarry
+name_de = Der Opalbruch
+hint    = Only star opals survive a blast, but not lava! Open the vaults, but be quick: dwarfs want the gems too. Light the long fuse, then run!
+hint_de = Nur Sternopale überstehen Explosionen, aber keine Lava! Öffne die Kammern, bevor die Zwerge alles holen. An der langen Zündschnur: lauf!
+quota   = 230
+dwarf_anger = 20
+termites = sideways
+moss_grow = drip
+drip_time = 4
+crumble_time = 10
+
+map:
+############################################################################
+#        D                                                                 #
+# 12 !... * *.* *.* @..   .......*..    o.*.. *..*...*. ..*....*......*..o #
+#  ################ ...o ..o.........  ################ .################. #
+#  #             .# .####.######%%###  =.             # .#             .=. #
+#  #u*d*u*d*u*d* .# .#d*   *##*   *d#  =.u*d*u*d*u*d*u# .#u*d*u*d*u*d*u.=. #
+#  @@@@@@@@@@@@@=.# .###   ####   ###  =.@@@@@@@@@@@@@@!!@@@@@@@@@@@@@@.=. #
+#  #=============.# .#d* h *##* hh*d#  ##============== .################. #
+#  #T   .    .   .# .#.#########..#.#  ##~~~~~~~~~~~~~# .................. #
+#  # ####.####.## # .................  ################ .################. #
+#  #   T   .   L  # .o. C ..*..@.....  #. T ...*..  F.# .#.F  ..*... T .#. #
+#  #######.###;#### .................  #.*.. ##.. #;#.# .#..*. .##..#;#.#. #
+#  .........o. ...! ...........*.!.D. .######..#### ### .########..## ###. #
+#                                            T      !                      #
+#  ..*.......#~#...  *............... ...o.*.*..*.#~#..L*.o...o....*#~#.o. #
+#  ...........#....  ......:O:.................:O:.#...  ............#.... #
+#  ################  ..o....*......@  ......*...*.o....     o            . #
+#  ==.            #  .....   ...%####   ####%...   ....  # ##############. #
+#  ==.u*d*u*d*u*d*#  ..*....         L        o   ...*.  #@            .#. #
+#  ==.@@@@@@@@@@@@@  ..:O:#####                 #:O:#..  #@u*d*u*d*u*d*.#. #
+#  ################  .o.d..  !    ##########   !  d..o.  #@@@@@@@@@@@@=.#.F#
+#  .....!..........  ...*.        #  .*r*  #       .*..  #=============.#. #
+#  ################  ....####     #N..  .. #     ###:O:  #............ .#. #
+#  #            .==  ..o....       .######.       ..o*.  #.N...*.d.*... R  #
+#  #u*d*u*d*u*d*.==  :O:*....###~#.........#~#.####.*.. D#..............#.F#
+#  @@@@@@@@@@@@@.==  .*h....:O:.#..* ..@ ..*#.:O:...h..  ################. #
+#  ################  ..#;#...d.................d.#;#...  .!......#;#...... #
+#  !...............  ... *......*................* ...*  *..*.*... .*..... #
+#                             T                 T           T   F          #
+# ######################~#########################~###############~#########
+# ##########################################################################
+# ###    =#oouo*oooooo*ouoooo*ooooooo*oooooo*ooooo*oooooo*oouooo*oooooo#####
+#   B    =#ouooooonoooouoooonouooooooonouooooooooounooooouoonooooooouoo#####
+# ### X  =@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@####
+# #######==============================================================@####
+# ######  #                           #                           #    @####
+#         #                           #                           #    #####
+# ######  #             #             #             #             #    #####
+# ######  #             #             #             #             #    #####
+# ######                #                           #                  #####
+# ######                #                           #                  #####
+# ##############~~~~~#########~~~~~#########~~~~~#########~~~~~#############
+# ############;######################;###############;##############;#######
+# o.... . ...  * ..*.  . ...*  .. ... ....... o. ..   ...  ...   . . . ...o#
+# .....*.... . .....  N ... .  ...... ....  N .......  ....  N .o...  . .b.#
+#.. .. .. .. #~#...*..*.. ...*.. .o.#~#.... ....*.. #~#. ... ... ..#~#.... #
+############################################################################

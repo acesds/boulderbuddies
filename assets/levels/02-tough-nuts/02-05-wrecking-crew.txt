@@ -1,0 +1,68 @@
+# Pack 2, level 5: Wrecking Crew. No dynamite: the monsters are the dynamite. A squashed
+# monster explodes and takes the brick (and the bombs) beside it along.
+# Every hall has a chute: an open shaft past the vaults, and rocks in a row at the top. The
+# rock beside the hole plugs it, so nothing gets out. Push it in while a monster is in the
+# shaft. A miss drops through to the bottom; dig in behind the next rock and push that up.
+# An open hole lets the survivors out, so plug it again quickly.
+#  - Termites stop right below you. Cross over to the other side of the hole, and they have
+#    to pass the shaft and climb up. If one sits at the very top, in the rock's way, go down
+#    the next shaft and it comes down again
+#  - hall A: two Termites, a vault on each side. Hall B1: the same with a wall in between
+#  - the field, behind the red doors (the key is in the yard): two moths in each den. A
+#    Flutter keeps the wall on its left, so it tours every tunnel you dig: dig from the foot
+#    of the shaft to the den, open it from one step away, and leave by the door
+#  - hall B2: lead the two Termites under the ceiling wall, from the gallery below (row 26)
+#  - hall C: three Termites and two walls, over and under; the shaft lights the great fuse
+#  - the cellar: a bomb on a ledge over a vault, a moth ring with a chute, and the exit
+# There's solid rock between the two moth fields, or they'd fly across and out of the other
+# chute. The dirt between the rocks keeps anyone from pushing one backwards.
+# A bot got 304 gems without cracking a nut; the vault under the fuse is 70 of them.
+name    = Wrecking Crew
+name_de = Abrisstrupp
+hint    = Squashed monsters explode! Lure one into a shaft and push a rock down on it. Termites chase you, Flutters follow the tunnels you dig. Plug the hole after!
+hint_de = Zerquetschte Monster explodieren! Lock sie in den Schacht und schieb einen Stein hinab. Termiten jagen dich, Falter folgen deinen Gängen. Loch zustopfen!
+quota   = 240
+
+map:
+################################################################################
+#.... .......o.o..o...o....o..n.. .n..... o..........n.. ........o*............#
+#.12.  ....................... o....o... o...o.....o............o.o......... ..#
+#....**o. ...n...  ...o....o.o. ....o................o.....n**...........o.....#
+#............=..................o... .*....n.n......... . ........n.. .o...o...#
+#....o...o.*.... ...o .......o.*.r. o........=..*o.. .oo... n.....=...o... ....#
+#.... ..............o..... ..........*. ... o..o..n....n.............o.........#
+#.############################################################################.#
+#                                                                              #
+#       ###                    ###  ###               ###              ###     #
+#.###.o.o o.o.#### #####.o.o.o.o #### o.o.o.o.## ##.o.o o.o.########.o.o o.o.#.#
+#.####### ######## ############# #### ########## ###### ################ #####.#
+#.###***= =***#### #######*****= #### =*****#### ##***= =***#######****= =***#.#
+#.###***= =***#### #######*****= #### =*****#### ##***= =***#######****= =***#.#
+#.###***= =***#### #######*****= #### =*****#### ##***= =***#######****= =***#.#
+#.###ddd= =ddd#### #######ddddd= #### =ddddd#### ##ddd= =ddd#######dddd= =ddd#.#
+#.####### ######## ############# #### ########## ###### ################ #####.#
+#.#              # #............ #### .........# #            #     #        #.#
+#.#              # #.*.........# #### #........# #            #     #        #.#
+#.#              # #...........# #### #........# #            #  T  #        #.#
+#.#              # R ..........# #### #....... R #            #     #        #.#
+#.# T          T # #*..........# #### #........# # T        T # T            #.#
+#.################ #.. F  F ...########.. F F .# #############################.#
+#.################ #.............####........*.# #############################.#
+#.################ ############################# #############################.#
+#                                                                              #
+#                    ###                                                       #
+#.##############.o.o.o o.o.##################### #############################.#
+#.#################### ######################### #....o.....o.... .*.... ......#
+#.#################### @@@@@@@@@@@@@@@@@@@@@@@@# #.........###.............. ..#
+#.#################### @#########==============#.......o.o.o #.... @ #.........#
+#.#################### ##########**************# #...####### #....## #.........#
+#.#             #              ##**************# #... F       ....## #.........#
+#.#       #     #              ##dddddddddddddd# #...  ####=  .. .#=======# ...#
+#.#  T    #     #              ################# #.n.  dddd=  ....#*******#....#
+#.#       #     #              ################# #...  ####=  . ..#*******#. ..#
+#.# T T   #                    ################# #...       F ..o*#ddddddd#....#
+#.############################################## #...#########....######### ...#
+#                                                #..............o...........o..#
+#                                                #.....o... .... ...*..... ....#
+#.############################################## #..o  ....... . n.n.....*..X..#
+################################################################################

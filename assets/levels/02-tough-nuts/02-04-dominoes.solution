@@ -1,0 +1,29 @@
+# The yard and the dynamite; benches A to E; light it and wait in the shaft; the
+# vaults, the key, the treasury, the cellar, and out.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+d r4 d r3 d2 r6 u r3 u r4 d r2 u3 r8 d l
+r u2 r2 d r7 d r6 d l r u r5 u r3 u d5
+r5 u r4 u3 r4 d r2 d l2 u3 l10 r d r d2 l2
+u l2 u l15 u l29 d2 r3 d l r d2 r8 u r19 d
+r5 u r13 u l26 d l4 u l17 d l3 u l4 d l d
+l4 d4 r10 d l4 u r6 d l5 u r12 d r2 u r16 d
+l7 u r9 d l8 u r10 d l8 u r10 d l9 u r16 d
+r8 u l10 d r9 u l11 d r10 u r7 d r2 u r7 d
+l4 u r6 d l5 u l65 d * . u2 l4 d7 .130 u6 r3
+d r d7 l u l d r3 u2 l u5 r3 d4 r d3 r
+u r d r u r d r u r d r u r d r
+u r d r u r d r u7 r2 d7 r u r d r
+u r d r u r d r u r d r u2 l u5 r3
+d7 r u r d r u r d r u r d r u r
+d r u r d u3 r2 d3 r u r d r u r d
+r u r d r u r d r u r d r u2 l u
+l9 u2 r4 l4 d2 r9 u4 r4 d7 l u d r3 u r d
+r u r d r u2 l u5 r4 d7 l u d r3 u r
+d r u2 l u l3 u5 l44 d l4 d4 l4 u2 r l d2
+l10 u5 l7 d11 r10 d r5 d r18 d r2 d r12 u r2 u
+r9 d2 r5 .3 r d r u r d r u r d r u
+l7 .3 l4 u2 l4 d l u l5 d3 l3 d2 r d r2 u
+l7 u4 r u2 r u l4 d l d l6 d u l6 d5 l
+u2 l5 d r2 u6 d5 l7 d2 u2 l9 u2 l u r5 d l
+r u r3 u r2 d r19 d r3 d2 r10 d r7 d r2 d
+l2 u r3 d r5 u r10 u3 r d4 r

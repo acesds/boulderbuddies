@@ -1,0 +1,83 @@
+# Pack 2, level 7: The Hourglass. The depth of quicksand is a timer: three ticks a cell.
+#  - races: a rock blocks the corridor. Pushed onto the sand it's out of the way, but once it
+#    has sunk through, it drops into the gate you're running for and shuts it. Race A (one
+#    rock) leaves about 9 ticks to spare, race B (two rocks; the first shuts the second gate)
+#    and the key room about 6 to 9
+#  - the key room: three keys, each behind a rock, three gates. Only one order gets you
+#    through: right, left, bottom (the deepest sand with the furthest gate first)
+#  - the green key: in the Termites' den in the bottom hall. The shaft in the middle leads
+#    back up to the yard, to the key room's green door
+#  - the great hourglass: dig out the dirt under its neck, from the tunnel off the shaft or
+#    from below, and it runs for about a minute. Nibblers wait in the lower bulb. The little
+#    one runs into a chamber beside the bottom hall
+# No getting stuck: each race's rock ends in a pit cell you can reach from above, so a stick
+# of dynamite blasts it out again. Four sticks (two in the yard, one in each hall); the
+# spare ones open the vault in the first hall. The wrong order in the key room costs three.
+# A bot got 171 gems without the vault (16).
+name    = The Hourglass
+name_de = Die Sanduhr
+hint    = Sand takes its time: the deeper it is, the longer a rock needs to sink through. Push, then run! And think about which rock should go first.
+hint_de = Sand lässt sich Zeit: Je tiefer er ist, desto länger sinkt ein Stein. Schieb und dann lauf! Und überleg dir, welcher Stein zuerst dran ist.
+quota   = 170
+
+map:
+########################################################
+#.*....o.o.oo..**.....o. ** .*....oo*.. .. ....... .*..#
+#*12.... ............. ..o.**o.*n..o.....n. ..**nn..no.#
+#.......o......*...** oo**.o..*n .*....o* n.*...*.o.!..#
+#n.*... *......*....nn.....!.****......o.....*........*#
+#**..*... .*o.......*n n.n.*. ........o.*o.*.......*.nn#
+#................. ...**.ono...*..*..*.....*.. * .o..o #
+### ##############G###########################G#########
+### ############## ########################### #########
+###  o  *  ####### #**oo*d*o*oo****#######y  o    o  r##
+######:### ####### #d***o*do**no**d#########:# ####:####
+######:### ####### #do***d**o***odo#########:# ####:####
+######:### ####### #*ndn*oo*n****on#########:# o b#:####
+######:###  *d#### #o*n**do*oo****d#########:# #:##:####
+######:### ####### #=do*d*on*do**o=#########:#R#:##:####
+######:### ####### #==d****o*n**n==#########:# #:##:####
+######:###*####### #===**do*o**o===#########:#Y#:##:####
+######:### ####### #====n**no*o====#########:# #:##:####
+######:### ####### #=====***do=====#########:#B#:##:####
+######  *  ####### #======oo*======#########:# #:##:####
+###### ########### ########:################:# #:##:####
+####   ########### ########:################:# #:##:####
+#### ############# ########:################:#   ##:####
+#......*....*....#         .################:### ##:####
+#*....o.======.o.# ######## ################:#   ##:####
+#. ...*.=    = . # #######   ###############   ####:####
+#.*...o.=****=...# ######     ############## ######:####
+#.... ..=dddd=.n*# #####       #############   ####:####
+#o!.. n ======...# ####         ############## ####:####
+#  o...*.ono....n# ###           ############# ####:####
+#....... .*......# ##             ############ ####:####
+############## ### #                X######### ####:####
+############## ### #               ########### ####:####
+##  *   o   o  ### #               ###########      ####
+## ####:###:###### #               ################ ####
+## ####:###:###### #                                ####
+##*####:###:###### #               #####################
+## ####:###:###### #               #####################
+##  *d#:###:###### #               #####o*d****d**o*o###
+## ####:###:###### #               #####d*o*ooo***ooo###
+## ####:###:###### #               #####=d***o**ddd*=###
+##*####:###:###### #               #####==d*o******==###
+## ####:###:###### #               #####===***oooo===###
+##      ###:###### #            N  #####====o****====###
+####### ###:###### #  N            #####=====d**=====###
+#######  ##:###### #       N       #####======*======###
+######## ##:###### #...............###########:#########
+######## *  ###### ###########################:#########
+########### ###### ###########################:#########
+###########   #### ###########################.#########
+############# #### ###########################.#########
+#..*.........*.*.*......o..............               ##
+#... ...*.*........*.*.*..*...*....*...               ##
+#..no*. .nn.*.........o...............#               ##
+#nn....... on.*...*nn....... T      ..#               ##
+#*n..*o...*.o .....nn.. o...    g   ..#               ##
+#*.*.*oo...... *..o... *on..      T ..#               ##
+#..n. no....on....n...*.!..............               ##
+#.*. ...*nn*.. ...n...*....*.....*.....               ##
+########################################################

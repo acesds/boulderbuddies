@@ -1,0 +1,16 @@
+# Every gem: 150 of 150, with no diamond smashed.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+d2 r3 d3 l2 d3 L u2 r4 u3 r R d r4 d3 r5 R
+d2 r D r3 d2 r u5 r2 l d2 R l10 d5 l5 u2 l
+L d2 l6 d r4 R d l2 d2 r37 d4 l5 D r2 d5 l
+u l u l6 d l3 L d r u5 r4 d3 r6 u4 r3 u
+r5 u2 r3 d r3 U r u r2 d3 l2 L d4 l d3 l
+u2 l u5 L r R l5 d2 r d l3 D u12 r8 R r2
+U r2 u U u3 l2 u r u L r3 d U d l5 u
+l3 u2 l u l3 d5 r2 d3 l r3 d2 r5 D r2 D d7
+r d3 l L u22 U l8 U l4 d10 l d8 l2 d6 l6 d
+l25 L2 r u2 r9 u3 l d l2 L u l3 d l2 d4 l2
+L2 l2 U r2 u r12 u r14 u4 r3 u3 l34 u2 r4 u r3
+u r5 u3 d3 r2 u2 r2 u10 r2 d3 r11 U3 u d r2 u2
+r u r R d3 l6 u4 l15 d4 l5 u3 l2 d3 r4 d9 l5
+d l2 d l2 d2 r34 d10 l28

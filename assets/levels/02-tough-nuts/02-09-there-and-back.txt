@@ -1,0 +1,87 @@
+# Pack 2, level 9: There and Back. Your own tunnels are the monsters' roads.
+#  - the way in is calm: four floors, each in two halves with a walled shaft between them, and
+#    two gaps in the rock under each half. What you dig open stays open
+#  - the trigger: a rock rests on the red key at the bottom. Take the key, and it drops onto a
+#    fuse of bombs that runs up the shaft in about 9 seconds and blows open eight nests of
+#    three Termites and a window to an old gallery on each side of every floor
+#  - gems for plugs: on floors 1 and 3 a diamond shuts the gallery next to the shaft, so taking
+#    it on the way in opens the road; on floors 2 and 4 the gallery is open as far as the gem
+#    at the short gap, so the long way round (the outer gap) keeps it shut
+#  - the way out is a chain of keys: red opens the vault on floor 4 east with the yellow key,
+#    yellow floor 3 west (green), green floor 2 east (blue), blue the exit and the vault on
+#    floor 1 west. Changing sides means crossing the shaft through the galleries. Termites
+#    line up with your row: draw them away, then cross on another floor
+#  - the vaults have doors on both sides, and Termites can't follow. A rock lies beside every
+#    gap to push down on whoever climbs up after you, and three sticks of dynamite are buried
+# No getting stuck: keys and doors lie in bedrock, every half floor has two gaps.
+# 207 gems with every nut; a bot got 162 looting the west and the lower east before the key.
+name    = There and Back
+name_de = Hin und zurück
+hint    = Calm on the way in, wild on the way out: every tunnel you dig is a road for the Termites! They run straight at you and never take a detour.
+hint_de = Hinein geht's ruhig, hinaus wird's wild: Jeder Gang, den du gräbst, ist eine Straße für die Termiten! Sie laufen stur geradeaus auf dich zu.
+quota   = 160
+
+map:
+#################################################
+#......o....o. ..on..........nn......n......**o.#
+#.o........o.o..o......1.2......o...o.o........*#
+#o*....... ....o........................*......o#
+#.....................#####.............*......*#
+#....o...o*..n....o.. B X B ..o....o..o.o..o....#
+####.############.#############.############.####
+#.....................#####.....................#
+#.....................##@##.....................#
+#.....................##@##.....................#
+#...   *   * * *   *d  =@=  d*   * * *   *   ...#
+#n....................##@##.....................#
+#..o.............*..*.##@##..........*o*...o..oo#
+#oo.oo..#######...*...##@##*.... ...o...o.*....o#
+#.... ..##d*d##..o######@######......o..o.o....n#
+#...... B ddd B ..#TTT =@= TTT#... .....*.......#
+#.*.....#######...######@######....o..*.........#
+#....o............o...##@##...o.......oo...o....#
+####.############.######@######.############.####
+#o....................##@##.....................#
+#.....................##@##...........!.........#
+#.....................##@##.....................#
+#o.. *d*   * * *       =@=       * * *   *d* .o.#
+#.....................##@##...................n.#
+#.....o...o...........##@##.no.o................#
+#...o. .o.o.....o..o..##@##.......#######..o...o#
+#o ...on...o....o.######@######...##dbd##.....o.#
+#.............*...#TTT =@= TTT#.. G ddd G ......#
+#..........no.....######@######...#######..... .#
+#....o....oo......o...##@##...o............o...o#
+####.############.######@######.############.####
+#.*...................##@##.....................#
+#.........!...........##@##.....................#
+#.o...................##@##.....................#
+#...   *   * * *   *d  =@=  d*   * * *   *   .n.#
+#.....................##@##....................o#
+#...n.................##@##..........o .*o .....#
+#..n. ..#######..o*.oo##@##........*o.no.nn....n#
+#.......##dgd##...######@######.....o*..o.......#
+#n..... Y ddd Y ..#TTT =@= TTT#...*..no.o.......#
+#.o.....#######...######@######..... ..*.......o#
+#n...o............o...##@##...o........ ...o....#
+####.############.######@######.############.####
+#.....................##@##.....................#
+#.o...................##@##.....................#
+#.o...................##@##...................*.#
+#. . *d*   ... *       =@=       * * *   *d* . .#
+# ....................##@##.....................#
+#.. .o .....!.*o*.o.. ##@##..o.............*.o.*#
+#..n..oo....o...o...n ##@##n......#######..n...*#
+#o.*.....*........######@######...##dyd##....oo.#
+#.......*n........#TTT =@= TTT#.. R ddd R ....n.#
+#.......noo.......######@######...#######.......#
+#.n..o............o...##@##*..o............o....#
+####.############.######@######.############.####
+#.....................##@##.....o...............#
+#.....................##@##.....r...............#
+#.... ...........  .*.##@##....# #........*..*o.#
+#..o........o*...*o...##@####### ##.....o.......#
+# ..*..n..............##@@@@@@@@@##......*n.o*..#
+#.............*..o....#############......*.n*...#
+#.....*... n.*......*n..........................#
+#################################################

@@ -1,0 +1,113 @@
+# Pack 2, level 6: Twin Shafts. What you do in one shaft opens the way in the other, and
+# lets something out there. West and east lie close enough to see both at once.
+#  - sinking stones: two stones block the east shaft. A tunnel from the west shaft ends
+#    under them: dig out the last cell, and they drop into a pit and shut the tunnel
+#  - marble runs: from the east, push a rock onto the quicksand (rocks sink through, buddies
+#    can't follow). It rolls down the stairs of brick onto a bomb beside a plug in the west
+#    shaft. The second run is held up by a bit of dirt that's dug out from the west shaft
+#  - so: west tunnel, east run, west tunnel, dirt, east run, going back and forth
+#  - three crews of two Termites: one under each plug, one behind the second stones. They
+#    climb after you. Two rocks lie on a ledge over the west shaft (row 14) and two over the
+#    east one (row 25): push one down on a climber beside the brick in the shaft's wall, and
+#    the blast opens the vault behind it. The third crew has to be outrun: they can't follow
+#    through doors, and in west 3 the strongroom has one on both sides
+#  - keys: blue (east 1), red (west 2), yellow (west 3): each opens a strongroom and a shortcut
+#    through the rock. Green (in the moths' cellar) opens the way to the exit
+#  - the shortcuts are quicker than the way round over the yard, but not safe. Blue: moths
+#    round an island, all the same way, so follow one. Red: the second crew comes to this
+#    door. Yellow: a cave with loose rocks and Nibblers, from west 3 to the moths' cellar,
+#    and with the green key up into the exit's room. The long ways stay open
+#  - missed the Termites? Beside each shaft vault lies a cave of tunnels, with Nibblers
+#    running up and down, two sticks of dynamite buried in the dirt and only brick towards
+#    the vault. Yellow doors, from the halls above and below: any earlier, and the sticks
+#    could blow the plugs in the west shaft and skip half the level
+#    In the east cave crumble walls lie over both sticks: they start to drop boulders once
+#    the dirt or the stick under them is gone. No crumble walls over open tunnels, or the
+#    boulders would have filled them long before anyone gets there
+#  - the pyramid between west 2 and west 3: a hidden way in through the ceiling over the
+#    yellow key (and a way out when the third crew comes), two buried sticks, and a burial
+#    chamber behind brick. The door at its tip is yellow too, for the same reason
+# No getting stuck: nothing heavy near the strongrooms and keys, the runs are shut off from
+# the shafts, and rocks that miss land in pits (columns 22 and 41) below the ways through.
+# Quicksand at the foot of the runs keeps the Termites out of them. The third crew waits
+# beside the shaft, as gems from the west vault fall down it and would squash them.
+# A bot got 296 gems without cracking a nut, and about 285 with both vaults won back by
+# dynamite; the vaults in the shafts are about 41 and 47.
+# With two, the leash (24 x 12 tiles) lets one stand in each shaft, but not one in the
+# west halls and one in the east halls.
+name    = Twin Shafts
+name_de = Zwillingsschächte
+hint    = What you do in one shaft opens the way in the other, and lets out what lives there! Rocks go where you can't. If something climbs after you, drop one on it.
+hint_de = Was du in einem Schacht tust, öffnet den Weg im anderen und lässt heraus, was dort haust! Klettert dir etwas nach, dann schieb ihm einen Stein auf den Kopf.
+quota   = 290
+crumble_time = 2
+
+map:
+################################################################
+#....... o..... .....n.. ....*....o.oo.*....on.......*.*..*....#
+#.12....*n. ..n.........o.. .o.....**.....*.o.......*..... ....#
+#......*..n.*n..o.o... ..*.o.......o.. .o. ...oo...o*.o........#
+#...... ...........o. ..*o*.. .....o.*...oo.o.* *..nn...*. ....#
+#...... ... ..*. ............ .......n.............*..oo.*.....#
+#.#############################.##############################.#
+#                                                              #
+###################### ################## ######################
+###################### ################## ######################
+###################### ################## ######################
+#*.o..n.. ...*.**....# ################## ######################
+#o..... .....n. .....  ################## ######################
+#....*...*.o....o*...# ################## ######################
+#ooo.o. *.n...... .o.o ################## ######################
+#*.n......*........### ##################o#...oo..*....*.**... #
+#..*.... *...o o.....# ##################o ...***on........**.*#
+#.o.*... ............#                   .#...n.....n.....*....#
+########Y############# ################## #... ........ ..*.*..#
+##             N###### #  F          F  ###.......o.........b..#
+## ..... ...... ###### # ###d##d##d##d# ###.......*.*........*.#
+## ..... ...... ###### B ############## B #.............*.*....#
+## .*!*. ..**.. ###### #        F       # #.........*...*....**#
+## ..... ...... =****= ################## #...o.*........ .....#
+## ..... ...... =****= #########           ...*..o.ooo.....n.*o#
+##              =****= ####### o.o.o..... o.o.n.......  ...n...#
+## ..... ...... =****= #######:########## #############Y########
+## ..... ...... =****= ######  ########## ######               #
+## ..*.. ..**.. =****= #####  =########## =****= ...... ...... #
+## ..... ...... =dddd= ####  =########### =****= ...... ..%%%. #
+##N     N       =dddd= ###  =############ =****= ..**.. ..*!.. #
+## ..... ...... ###### ##  =############# =****= ...... ...... #
+## ..... ...... ###### #  =############## =****=              N#
+## ..*.. ..!... ###### # =############### =****= ......N...... #
+## ..... ...... ###### #:################ =dddd= .%%%.. ...... #
+##          N   ###### # ################ =dddd= ..!*.. ..**.. #
+########Y#############=@@################ ###### ...... ...... #
+#..**..* *.....*.*...#=################## ###### ...... ...... #
+#..*.########....*... T        R            ####N           N  #
+#....#dddd  #.... ...# ################## # ###########Y########
+#....#ddddd B .. ....#T################## #o#.......... ...*...#
+#..r.########..*.....# ####################o TT........ ..*....#
+#....*.......*.......#                     .#......########....#
+#. ........ .........# #################### #......#  dddd#..  #
+###########Y########## ######################..... R ddddd#.. .#
+########### ########## ######################......########....#
+##########= =######### #########             ... *............ #
+#########== ==######## ####### o.o.o..... ###........* .. .*...#
+########!*. .* ####### #######:########## ######################
+#######=======  ###### ######  ########## ######################
+######=       = =##### #####  =########## ######################
+#####==*******= ==#### ####  =########### ######################
+####===ddddddd=  * ### ###  =############ ######################
+###=============== =## ##  =############# ######################
+##   .*. *  .*  *  .!# .. =############## ######################
+##.################### # =############### ######################
+##.################### #:################Y######################
+##.################### # ################ ######################
+##.###################=@@################ ######################
+#*... *.......*.....TT=#####        #####       F              #
+#....########........#     G     X  #.. Y     ##d##d#g#d##d##  #
+#... #  dd  #........# #####        #dN ##    d#############d F#
+# y. Y dddd Y .......# #########G####...##    ###############  #
+#.* .########....*...# #.o.**o.. ..o..*.##        F            #
+#..* .  ..... ... ...# Y .N .....N .*...########################
+###################### #.....*.*..*..*..########################
+###################### #..odd.*..o.*d.o.########################
+################################################################

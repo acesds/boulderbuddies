@@ -1,0 +1,26 @@
+{
+    "version": 3,
+    "cmakeMinimumRequired": { "major": 3, "minor": 26, "patch": 0 },
+    "configurePresets": [
+        {
+            "name": "clang",
+            "displayName": "Visual Studio 17 2022 (ClangCL, standalone LLVM)",
+            "description": "Default toolchain: clang-cl/lld-link from the standalone LLVM package at C:/Program Files/LLVM.",
+            "generator": "Visual Studio 17 2022",
+            "architecture": { "value": "x64", "strategy": "set" },
+            "toolset": { "value": "ClangCL", "strategy": "set" },
+            "binaryDir": "${sourceDir}/build",
+            "cacheVariables": {
+                "CMAKE_VS_GLOBALS": "LLVMInstallDir=C:/Program Files/LLVM;LLVMToolsVersion=22"
+            }
+        },
+        {
+            "name": "msvc",
+            "displayName": "Visual Studio 17 2022 (MSVC, fallback)",
+            "description": "cl.exe/link.exe, for when the standalone LLVM package isn't installed.",
+            "generator": "Visual Studio 17 2022",
+            "architecture": { "value": "x64", "strategy": "set" },
+            "binaryDir": "${sourceDir}/build-msvc"
+        }
+    ]
+}

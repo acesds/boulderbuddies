@@ -1,0 +1,80 @@
+# Pack 2, level 8: The Big Cheese. When to shut the moss in. It grows through three wheels in
+# a chain, and a fourth on its own for practice; shut in, it fills its space and hardens into
+# emeralds, so the space decides the harvest: about 62 a wheel, 125 for two with the neck.
+#  - moss_max = 160: two wheels are fine, all three turn to boulders
+#  - the lids: a chute with sand at the bottom over every neck (moss can't climb it, rocks sink
+#    through), rocks on ledges to push in. On an empty neck they shut it; over moss they wait in
+#    the sand. The first and the last chute shut the ways out into the bottom hall
+#  - the knives: under both inner necks lies a diamond. Once the moss is through, take it from
+#    below, light a stick there and run: what's behind the cut hardens at once, the rocks
+#    waiting in the sand drop into the gap (three fill it), and the next wheel starts afresh.
+#    With fewer rocks the moss can grow back through the neck once you've dug out the emeralds
+#  - the diamonds at the wheels' feet are stoppers, and the ways in once it has hardened
+#  - mouse nests under the wheels, plugged with dirt: the moss eats the plug, it hardens too,
+#    and the mice (Nibblers) eat their way in. The rock beside each nest is a cork: from the
+#    hall, push it one cell left, under the plug, before the moss gets there; a mouse in the
+#    way means waiting, and one cell too far opens a leak. Crushed mice leave gems
+#  - two Glimmerbugs in the third wheel burst into gems when the moss gets there: only slicing
+#    (or a leak) lets it get that far
+#  - the top hall: moths round two islands with diamonds (once let out, they patrol the shafts
+#    and chutes too), and a Termites' nest with diamonds; tunnel along row 5 to leave it shut
+#  - two sticks in the warren, one in the top hall; the vaults take a stick each
+# The moss reaches the second neck after about 110 s, the third wheel is full after about 190.
+# A bot got 286 gems with all four cheeses, without the vaults (20 each) or the islands. If it
+# all turns to stone, the practice cheese and everything in the halls still make about 285,
+# and 7 for each crushed mouse: possible, the hard way.
+name    = The Big Cheese
+name_de = Der große Käse
+hint    = Shut in, the green cheese hardens into emeralds. But if it's too big, it turns to stone: two wheels are fine, three are not! Unless you slice it...
+hint_de = Eingesperrt wird der grüne Käse zu Smaragden. Doch zu groß wird er zu Stein: Zwei Laibe gehen, drei nicht! Es sei denn, du schneidest ihn...
+quota   = 270
+moss_grow   = spread
+moss_harden = each
+moss_time   = 4
+drip_time   = 0
+moss_max    = 160
+surprise    = * */ d /* *
+
+map:
+############################################################
+#.... .o*.............*....................................#
+#.12. ............ F     ........Td ........ F   ......!...#
+#......n.......... .ddd. ........ddT........ .d. ..........#
+#.....*........... ..... ................... ... ..........#
+#....n............       ...................     ..........#
+#....*...............n.....o o.........o o.................#
+## ####### ### ### ##### ### ### ### ### ### ### ### ### # #
+## ####### ### ### ##### ### ### ### ### ### ### ### ### # #
+## ####### ### ### ##### ### ### ### ### ### ### ### ### # #
+## #######  o   o  #####  o   o  ###  o   o  ###  o   o  # #
+## ########### ############# ########### ########### ##### #
+## ####.. #### ######. .#### ####...#### ####...#### ##### #
+## ##.......## ####.......##:## ......##:##  ..L .## ##### #
+## ##... .. ## ####.......##:##. .. ..##:## ...  .## ##### #
+## # ........#:###..  . .. #:#........ #:#... .....#:##### #
+## #.m. .....    #.m ......    ...... .   . .. ....    ### #
+## #.   .....### #...... ..#d# ..... ..#d#   ..... ### ### #
+## ##.. .  .#### ## ..  ..##. #. ... .##. # . .L .#### ### #
+## ##. . ...d ## ##. .  ..d # #.  .. .d # #....   d ## ### #
+## ####...### ## ####.. ### # ###...### # ###...### ## ### #
+## #####.#### ## #####.#### # ####.#### # ####.#### ## ### #
+## ##N   o ## ## ##N   o ## # #NN  o ## # #NN  o ## ## ### #
+## ####### ## ## ####### ## # ###### ## # ###### ## ## ### #
+#....*..........*.........*........*....*...*..............#
+#........*......*...*..................*.....*.............#
+#......*..............................*...**.....*..*.....*#
+#**....*.*.............................**........*.........#
+#...........*..*...###########.###########... ....*........#
+#*o..*.....**.o....#                     #.....*.....*..*..#
+#.. ...*.*....n....# ..... ....... .....N#.*..*.......*....#
+#..................# .*!*. .d.d.d. ..*d. #...n.=======.....#
+#.....=======.* ..*# ..... ..*.*.. .d... #..**.=     =.....#
+#o....=     =.n .*.# .d... .d...d. ..d.. #.....=*****=...**#
+#o....=*****=* o ... N            N      ...*..=ddddd=.....#
+#. ...=ddddd=......# ..... ....... ..... #..n.*=======.....#
+#.o.n.=======.n..**# .d.d. .d...d. ..**. #..o..o. . *..*...#
+#..*....o..o.o.....# ..*.. ..*!*.. .d... #.*. ..**n.no.....#
+#..... .. .....*...# ..... ....... ..... #....n.  ......X..#
+#*..n*o...*........#      N              #***.n.* o.*......#
+#oo. o*..*.....o...###########.###########......*...n......#
+############################################################

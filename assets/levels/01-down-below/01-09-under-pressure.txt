@@ -1,0 +1,86 @@
+# Pack 1, level 9: Under Pressure. One gigantic vault with the whole cave built
+# round it. The top half is full of monsters, the bottom half full of gems.
+#  - the hall (top half): twelve Termites, ten Flutters and eight Glimmerbugs, all in one
+#    room. Four plugs of dirt let them out: two in the roof, one to the west, one to the
+#    east. Open one, get out of the way and hunt down whatever comes after you
+#  - the hoard (bottom half): solid gems under a layer of dirt, the only way in from
+#    the hall. Two brick kennels with six Nibblers each are buried in it, with bombs lying
+#    in the gems beside them. Take the gems from under a bomb and it drops; one bang by a
+#    kennel and the Nibblers are out and at the gems. Gems fall too: a monster that
+#    follows you in and gets one on its head goes off just the same. So hunt first
+#  - the gallery on the roof: a rack of boulders, nuts and bombs over a strip of dirt.
+#    Dig along the strip and they drop in behind you
+#  - the west hall: Termites come straight at you. A heap of dirt full of
+#    bombs, boulders and dynamite in the middle to meet them with, and boulders above
+#  - the east hall: high and open, for the wall followers, with stones along the top.
+#    Glimmerbugs burst into gems, which makes up for what gets lost in the hoard
+#  - in the dirt all round: loose boulders, nuts, bombs, dynamite and walls that crumble
+#    and let more boulders in, thickest in the corners at the top and along the ways down
+#  - the goo: glowmoss in the dirt, which eats its way through all of it in the four
+#    minutes, blocks the ways you haven't used yet, drips into the halls and turns to
+#    emeralds where it's shut in. None is planted in the narrow ways down on the west
+#    and east side, so there's a way out nearly to the end
+#  - below: moss dripping into a lake of lava, and the exit on an island in the middle
+name        = Under Pressure
+name_de     = Unter Druck
+hint        = Hunt the horde down before you touch the hoard. One bang in there lets the Nibblers loose on the gems!
+hint_de     = Erlege erst die Horde, bevor du den Schatz anrührst. Ein Knall da drin, und die Nibbler fallen über die Edelsteine her!
+quota       = 260
+time        = 240
+seed        = 1
+moss_time   = 32
+moss_harden = each
+moss_grow   = dirt
+drip_time   = 4
+crumble_time = 6
+surprise    = * */*d*/* *
+
+map:
+####################################################################
+#..................................................................#
+#.@..!....mmm..@......!.....o....12....o.......n...................#
+#...........mmm..n....................mm.@.....mmm..........o.!....#
+#....o..............*...............mmm.....!.o..m.................#
+#.!..o..@..!..@..o..mmm................o.........mo..o..o..n..@....#
+#..!..*..o.....o......om.o.......mmmm.......*.*....*..n..@..@..@..o#
+#!..!..!..o..o..o...................m..................o..!.....o..#
+#.................o.o.o.n.o.@.o.o.o.o.n.o.@.o.o..o..n..*...........#
+#.........mm.......................................................#
+#..........mom..*..                              ....o..mmmm.......#
+#........n.........                              ..........mm......#
+#..................                              ..................#
+#...o.o.@.o.o......                              .....o.o.@.o.o....#
+#..............############.#############.###########..............#
+#...           ############ ############# ###########.          ...#
+#...           .  T     L    F  F    T L           ##.          ...#
+#...  ..@..o..!##     T   F       L F     F  L  F  ##.          ...#
+#...  @..@.....##   F   L     T       F          L ##.          ...#
+#...  .!.....n.##         T T     T        L  F    ##.    ###   ...#
+#...  ..*..o..!##T T                     FT       L##.          ...#
+#..............##          T           T           ##.          ...#
+#...........%..##           #          #         #  .           ...#
+#..............##..................................##.          ...#
+#..............##d**=========**d******d=========***##....o..o..o...#
+#!..o..*..!*...##*d@=N N N  =@**d*****@=N N N  =@**##..@..@..n.....#
+#.@..o..o......##**d= N N N =****d*****= N N N =***##......!..!....#
+#.....o..@..%..##***=========*****d****=========d**##.......o..o...#
+#.o..o.........##****d******d******d******d******d*##..............#
+#..............##*****d******d******d******d******d##......@..!..n.#
+#..............##******d******d******d******d******##....@........*#
+#..........m...##d******d******d******d******d*****##.....o..@..o..#
+#..........mm..##*d******d******d******d******d****##...........o..#
+#.o........nmo.######################################.........omm..#
+#..............######################################..!........m..#
+#.............###;;;;#####;;;##########;;;#####;;;;###.............#
+#                                                                  #
+#                                                                  #
+#                                                                  #
+#                                                                  #
+#                    *ddd*    dd Xdd      *ddd*                    #
+#                    #####    ######      #####                    #
+#                    #####    ######      #####                    #
+#                      F       F            F                      #
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
+####################################################################

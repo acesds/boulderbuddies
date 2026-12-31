@@ -1,0 +1,61 @@
+# Pack 2, level 4: Dominoes. One stick of dynamite and one chain of bombs through the
+# whole cave. A blast reaches the eight cells around it, so a bomb sets off the next one
+# if they touch, corners too. The fuses in the rock are laid already; on five benches in
+# the gallery (row 11) a link is missing, and the bombs lying there have to close it.
+# Bombs only move sideways, one at a time, and one pushed off an edge goes off.
+#  - bench A: two bombs to push up, side by side between the two fuses
+#  - bench B, the points: the bomb links the fuse to the chamber with the red key, and
+#    the blast would destroy it. Push it over to the other side. The spare bomb on the
+#    right can close the gap too, but then the first one still burns the key
+#  - bench C: a stone and a nut are in the way: park them at the far left end
+#  - bench D: the near link goes to a poor little vault, the far one on to the rest, and its fire also burns open a way up into the poor vault
+#    from below (column 48)
+#  - bench E: bombs on both sides
+#  - then light it anywhere on the chain, and run: up to row 9 or into a shaft
+#  - every fuse blows the brick roofs off the vaults below it, and burnt-out fuses are
+#    the ways down. The key's chamber is dug open from the fuse under it (column 18)
+#  - bench, fuse and vaults fit on one screen (rows 11 to 18), so you can see where each
+#    fuse leads. Keep it that way
+#  - the yard: dirt, rocks, nuts, and the dynamite. The cellar: the same, a treasury
+#    behind the red door, and the exit
+# A broken link shuts off everything beyond it, and there's no second stick. The key can
+# burn while the chain stays whole, and that costs the treasury behind the red door, 41
+# gems. The quota allows for it: a bot got 314 without the key and 351 with it.
+name    = Dominoes
+name_de = Domino
+hint    = One stick of dynamite for the whole cave! Bombs set each other off when they touch, corners too. Close the gaps, but keep the fire away from the key.
+hint_de = Eine Stange Dynamit für die ganze Höhle! Bomben zünden sich an, wenn sie sich berühren, auch über Eck. Schließ die Lücken, aber schütze den Schlüssel.
+quota   = 300
+
+map:
+##############################################################################
+#...... .o..*....... .n......n.o..*. .. ..o.....n.n.. o*.o*.....*. ..... ...n#
+#.12.....o....o.......o......*...o............o. ..o. ...oo .... . *.o...... #
+#........*o. ....o ... ....o...n..o.....n.............o....o . o...o...o.....#
+#....n... .nn.n......... ..on..=...o..........n....... ..... .. . ...n.......#
+#......o......=...*o.o  *...... ..... ...o.o..=... .........! ..* ...=.......#
+#.....o........*.... ..... o.. ..n.o....o  . ...... ..... ..*......o o... o.n#
+#.##########################################################################.#
+#.##########################################################################.#
+#                                                                            #
+#                                                                            #
+#.##      @ @  ##### @   @ ##        o n @ @  # @ @        @   # @      @ @ .#
+#.###@##@###########@#@#@#######@##@##################@##@###@####@###@#####.#
+#.###@##@######### r@#@#@#######@##@############ dddd=@##@###@####@###@#####.#
+#.###@##@#########.###@#@#######@##@############.########@###@####@###@#####.#
+#.###@##@@@@@@@@@@@@@@@#@@@@@@@@@##@@@@@@@@@@@@@@@@@@@@@@@###@@@@@@###@@@@##.#
+#.#====##==============#==========#===========#============#========#======#.#
+#.#****##**************#**********#***********#************#********#******#.#
+#.#dddd##dddddddddddddd#dddddddddd#ddddddddddd#dddddddddddd#dddddddd#dddddd#.#
+#.##########################################################################.#
+#.##########################################################################.#
+#.... .......o. oo.....*...o.........o.......n......o... ....o...... o.on. ..#
+#...... ..o... ............*...*.o. .....o..*... o........o............o.....#
+#...o .........o. *.*.................. o.n......n....**........#########. ..#
+#.... *.n.n..... .......o........n..*o.o...o. .o... . *.o.n.....##      #....#
+#.. ....*.=....... ...o.......n..=.n......... .....o......=...o.R dddddd#.*..#
+#....o.  ..........o ...............n..........n.... n........ n##dddddd#....#
+#..no........o...on ..n.....n.......o...n.*oo..=........oo...o .#########....#
+#..o...n.. .. ..*..o..=....*... ...... ..o.*..........o.... ..o..............#
+#..... ...o... ... ..o.  .... o...n..o........o*.*......n..................X.#
+##############################################################################

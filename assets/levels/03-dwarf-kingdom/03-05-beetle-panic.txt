@@ -1,0 +1,71 @@
+# Pack 3, level 5: Beetle Panic. Beetles burst into gems as soon as they touch moss, and they always follow
+# the wall on their right. So take the right plug of dirt away, jump back, and they turn in by themselves.
+#  - ten rings with beetles running laps. Some have wells with moss at the bottom, two deep: the gems plug a
+#    well until somebody clears them away. Some have moss over the ring, others rocks and bombs on dirt
+#  - five dwarfs dig wherever there are gems. They let the beetles out, and carry off whatever you leave
+#    lying, to the chest in their home. Rob it, and they come after you
+#  - dwarfs pat beetles, which hold still then. Whatever hits the beetle gets the dwarf, too; the
+#    beetle's gems survive that
+#  - acid drips across the tunnels into drains of lava. A beetle that gets under one bursts there
+#  - nothing done at all, the chest gets to about 120 gems by itself: not enough
+#  - the two small drips shut in beside the home: as long as moss can drip anywhere, none of it in the
+#    cave hardens into emeralds. Leave them in
+name    = Beetle Panic
+name_de = Käferalarm
+hint    = Beetles burst into gems when they touch moss, and always follow the wall on their right. Dig them a way to the moss, jump back, and beat the dwarfs to it!
+hint_de = Käfer platzen an Moos zu Edelsteinen und laufen immer an der rechten Wand entlang. Grab ihnen den Weg zum Moos frei, spring zurück und sammle!
+quota   = 220
+dwarf_anger = 20
+termites = sideways
+moss_grow = drip
+drip_time = 4
+crumble_time = 10
+
+map:
+############################################################################
+# 1 2 ..........................................*.......................n..#
+#.################. ###o##o##o##o###.  .####;###;###;### .################.#
+#.################. .................  ................. .#..............#.#
+#.#              #. #    L         #.  .#              # .#         L    #.#
+#.# .. .....L.*. #o #  ..........  #.  .# ...........o # .# ............ #.#
+#.# .*..n*...*.. #. # .n..........L#.  .# o*...d......L# .#  ..*...*...  #.#
+#.#L......*..... #. #L..d...d...d. #.  .#L........**.. # .#L....o....... #.#
+#.#  ..........  #. # .... ... ... #.  .# ............ # .# . ........ . #.#
+#.#          L   #. #          L   #.  .o              # .#          L   #.#
+#....*............. .................! .o...*.....*....# ..o  ..*..........#
+#.####.;.###.;.###. ################.  .################ .###.;.###.;.####.#
+#.#####;#####;####.!################.  .################ .####;#####;#####.#
+#.################. ########;#######.  .#######;######## .########%#######.#
+#.................. ........ .....o..  ....*... ........ ......... ........#
+#                                                                         F#
+#........n......... o......#~#.*.....  ..*....#~#.......!........#~#.......#
+#.###o##@##o##@###* ..*.#############  #############.... .###;###;###;####.#
+#.................. ....#############  #############.*.. ..................#
+#.#         L    #. .o. ##                        ##.... *#         L    #.#
+#.#  ...o......  #. ....##  D!   T D    D T   iD  ##.  . .# ............ #.#
+#.# .*.......... #.  ...##   #   #        #   #   ##.... .# .....*...... #.#
+#.#L....d...*... #. n        #   #        #   #          .#L..*.....*... #.#
+#.#  ..........  #. ..####     D                  ####.. .# ............ #.#
+#.#          L   #. !.#;##                        ##;#.. .#          L   #.#
+#.#..  ......  ..#. ..# ##.*...*..   C    ..*...*.## #.. .################.#
+#.################. ..   ..######################..  ... .################.#
+#.################. ..#~############################~#.  ..................#
+#.########%#######. ..###..#;#...*..o  .. *...#;#..###.. ..o .. .o...o *...#
+#...o..... .....*.. .......n ... ....  .. ..... ........ ...    .... ......#
+#                  T                                    T             F    #
+#...n....#~#....... .o.....#~#*....o.  .o. ...#~#.. .... ..o.. ..n..n... ..#
+#.####;#######;###. ################.  .###o##@##o##@### .################*#
+#.................. ################o  ..........*....n. .################.#
+#.#         L    #. #         L    #. !.#         L    # .#      L       #.#
+#.# ............ #. # ............ #.  .# ..o...... .. # .#  ..........  #.#
+#.# .o.d....o..* #. # .*.o.*...... #.  .# ............ #!.# .*.*...*.*..L#.#
+#.#L......*..... #. #L........*... #.  .#L..*.....*... # .#L.....d...... #.#
+#.# .. ...... .. #. # .....*...... #.  .# .....  ..... # o#  ..........  #.#
+#.#          L   #. #          L   #.  .#          L   # .#       L      #.#
+#.#..n........n..#.!................. T................. ..................#
+#.################. ####.;.###.;.###.  .################ .####.;.##.;*####.#
+#.################. #####;#####;####.  .################ .#####;####;#####.#
+#.################. ################.  .################ .################.#
+# .....*..........   ..............     ............*... n...*...........n.#
+#           F                                                             X#
+############################################################################

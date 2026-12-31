@@ -1,0 +1,22 @@
+# The red room; the cage; the shutters; the garden loop, and the blue room; then the
+# loose gems in the hall and the cellar, and out.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+r3 u4 . l2 u3 r l u4 r2 d2 u2 r2 d2 u2 r2 d2
+u2 r3 d4 l r d3 l7 d . d4 r35 d6 r4 u3 l4 u5
+l12 u4 .20 u . r2 D l2 d . d4 r15 u6 l11 . l
+.6 r12 d4 u4 l15 d . u . r2 u3 l r u5 l2 d
+u l2 d u l2 d u l2 d u l2 d u l2 d u
+l2 d5 r l d3 r12 d . d6 r12 d10 r17 d3 r u4 l7
+u l5 u5 l6 u5 r3 u6 r3 d r l u l3 d6 r28 u5
+l .39 l .40 r2 d5 l13 u4 . l2 d u l2 d u l2
+d u l2 d u r10 d u r2 d u r2 d u r2 d
+u l8 d . d5 r16 d3 l2 d4 u4 r2 u3 l50 d2 . l7
+d11 r14 u11 l14 d5 l L l L r u5 r8 u . u l16
+d .74 d2 . d u l2 d u r2 u .2 d . r2 d
+u r3 d4 l r d3 l9 u3 r l u4 r4 u . u .
+u2 r67 d l d3 l2 d6 l2 u2 l4 d r l6 u3 d4 l
+d l2 d l d2 l d2 r2 u d r4 l u4 l u l8
+d3 r d u2 l u l6 u2 l2 d3 l2 d2 l u r3 d2
+u2 r3 d l r u2 r2 u2 r7 d4 r3 d r2 l u2 r
+u3 r9 d r5 d l2 u2 l7 u l15 u l14 d r16 u r15
+d2 r2 d5 r6

@@ -1,0 +1,57 @@
+# Pack 1, level 5: Lantern Moths. A dark gallery of walls you can't see: eight
+# islands of ghost walls in an empty hall, seven of them with a Flutter flying round
+# it. The moths keep to the walls, so their laps show you the islands' shapes (a spur,
+# a bay, an L, a foot). The gems sit in notches in the islands' edges, right in the
+# moths' way: step in behind one, grab, step out.
+#  - the attic: a dirt band over the hall, emeralds and a few boulders, and five
+#    bombs hanging over shafts down into the hall, one over each top island and one
+#    over the exit's. Dig the dirt under one (reach) and it drops: on a moth passing
+#    under, it kills it; either way the blast tears open the island's top, and the
+#    diamond inside (or the exit) is yours. Time it: the moth has to be about four
+#    to seven ticks short of the shaft
+#  - the exit, in plain sight in the middle of the hall, sealed in an island
+#  - the two bottom moths have no bombs over them. The lantern under the exit's island
+#    draws them (and the exit's moth) off their rounds for ten seconds, about long enough
+#    for one island; or take their gems by dodging. Its light doesn't reach the top moths.
+#    Once it's out they fly on to the next wall, so their rounds change
+#  - the dark floor: no moths down there, just fences you can't see, gems behind them
+# Quota 44 of 48: the attic, the top islands and the floor make 41, so at least three
+# have to come from the two live moths' islands.
+name        = Lantern Moths
+name_de     = Laternenfalter
+hint        = The moths fly round walls you can't see. Drop a bomb as one comes up to its shaft. Down below, touch the lantern: moths near it fly to its light.
+hint_de     = Die Falter umkreisen unsichtbare Wände. Lass eine Bombe fallen, kurz bevor einer kommt. Berühr unten die Laterne: Ihr Licht lockt die Falter in der Nähe an.
+quota       = 44
+lantern_time  = 10
+lantern_range = 8
+seed        = 1
+
+map:
+################################################
+#12......o....*..........o.......*....o........#
+#....*...............*......................*..#
+#..........*...............*........*..........#
+#......@..........@.....@....@..........@....*.#
+#..............................................#
+##.#### ########## ##### #### ########## ####.##
+#                                              #
+#                                              #
+#  F          F          F          F          #
+#   ?*????*?   ?*????*?   ?*????*?   ?*????*?  #
+#   ???d????   ???d????   ????d???   ???d????  #
+#   *??????*   ????????   *??????*   ????????  #
+#   ????????   ????????   ???  ???       ????  #
+#                 ??                     ????  #
+#                                              #
+#                                              #
+#      F            F         F                #
+#       ?*?????*?    ???????   ?*????*?        #
+#       ?????????    ???X???   ????????        #
+#       *???????*    ???????   ???????*        #
+#       ?????????    ???????   ????????        #
+#                    ???????   ???             #
+#                              ???             #
+#    ?????         ?????i            ????      #
+#    ?      ?      ?      ?          ?    ?    #
+#  * ?  * * ?   *  ?  *   ?  *       ?  * ?  * #
+################################################

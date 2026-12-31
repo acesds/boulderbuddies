@@ -1,0 +1,55 @@
+# Tutorial 6: meet the Termites. They live in a nest of winding alleys and
+# chase you wherever you are, but slowly, and blindly: always straight towards
+# you, so a wall in the way stops them. They won't step under a boulder that is
+# about to drop, and they can't go through doors.
+#  - up top: each Termite climbs its alley towards you and waits under the dirt
+#    cap. Stand beside the cap, reach for it: the boulder drops onto it. Then step
+#    back from the bang. Dig down into the alleys for their gems
+#  - the yellow key opens the way down into your refuge, a shaft walled off from
+#    the nest: the Termites can't get at you there. The red key is at the bottom
+#  - the red door leads out into the west wing, where Termites are waiting: use
+#    the walls and the loose boulders. Then dig up to the boulder tunnel. Below it, a bomb hangs
+#    over the Termites' alley: stand beside its plug and they climb up and wait
+#    under it. Reach for the plug, step back
+#  - then dig along under the boulders: each one drops in behind you
+#  - the last chamber has Termites of its own: keep them on the far side of a
+#    wall while you take the gems, and leave
+name  = Meet the Termites
+name_de = Die Termiten kommen
+hint  = Termites chase you, slowly and always straight at you. Lure them under boulders, or keep a wall between you.
+hint_de = Termiten jagen dich, langsam und immer geradewegs auf dich zu. Lock sie unter Felsbrocken oder bring eine Wand zwischen euch.
+quota = 40
+
+map:
+################################################################
+#12   ........... ...... ...@.. ...... ...... ...... ...... ...#
+#...............o........o....o.......@......o...........@...o.#
+#........o...........................................o.........#
+#.@......###.### ##.###.###.## ###*###.##.### ###*##.#... ##.###
+#.*......#.###.  #...*#.#.###.   ###.###.##.  #*##..##### .#.#o#
+#.........##.#  .###.## ###.###. #.###.###.# .#.#. ##..#.T## #.#
+#.....o..##.#. ### # #.            #.###.#   .#.## .#          #
+#.....*...           #  .##.###.##   #.#T  # #.       ###T## ###
+#........#T  ##y# .#   #....#.#.#.  T      #    *..# ##      ..#
+#.........*.*.###*##.###.##...#.###d*.#.*d.########.*##*.*.*#.d#
+##Y############################################ o  #############
+#  #..#*...#..o....#..*....#.. ..... ..... ..#  .. .*..o .. . o#
+#  #o.#......##.      ....## ..... ..... ....# ..  .. ..  ..  .#
+#  #.     T      .o.# .....#.... ..... ..... #..  *  .. *  *T  #
+#  #...o..*...#...#..T    #... ..... ..... ..# ..T..o ... .. . #
+#  #...###....#......#....#..................#o ..  .. ..  ..  #
+#  #..........      .......##o.o.o.o.o.o.o.o##. ..  ..  .T ..  #
+#  #....##.... .o.* o.#..#.................... .*o  * o..  o.. #
+#  #.    T     .#.. .......#.#######@#########  .. .. ..   . . #
+#  #.*.#..##.......     T*.#.........#########..   .  d ..   . #
+#  #.......o...###.........######### ######### ..o .#.#.. ..  o#
+#  #..#o...#......     ##..#.          T T   #  .. . #.  o..  .#
+#  ####....#..#... ..o ....#*... ...... ... .#.o .   *  ..  .. #
+#  #.       T      ..# ..#.#...        T. .T*# ..  ... .. T..  #
+#  #.o#......#..o..#.#    T#. . .... ...... .#  ..T ..o .. ..  #
+#  #..#......#.....#.#....##...             .# .  ..  .  ..  ..#
+#  #..#.....#..      ..o...#..*.d.*.**.* ....#..o ..  ..  .. X #
+#  #.   T       .... ......# .........*... ..#  .  ..  T. ..   #
+#  #....#..#.......#     T.#.. ..*... .....  # ..  .  ..  .  ..#
+#r R  .........#...#.......#.... ...... .....#  ..  ..  ..  .. #
+################################################################

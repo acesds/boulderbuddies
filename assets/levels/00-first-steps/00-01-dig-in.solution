@@ -1,0 +1,14 @@
+r4 d2 r4 u r6 d2    # the first emeralds
+l6 d2               # the diamond in the hollow
+l6 d r8 d r7 u      # more emeralds
+l11 d5 l5 d3 r12 u2 # and more, down the field
+r6 d2               # the red key
+r u13 r2            # up to the house, through the red door
+r3 r4 u r2          # two emeralds and the yellow key
+l3 d2 d2            # through the yellow door
+r3 d l5 d l3        # two emeralds and the green key
+r2 d2               # through the green door
+r3 d r4             # an emerald and the blue key
+l9 d r7 d2          # another emerald, then through the blue door
+l3 d r4 d           # the last two emeralds
+l7 d                # out

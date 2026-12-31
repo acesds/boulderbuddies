@@ -1,0 +1,56 @@
+# Tutorial 7: Nibbler alley. Nibblers run in straight lines and eat every gem in
+# their way. When they hit something they stop, for a moment or a while, then
+# pick a way at random (perhaps the blocked one again, and they stop again).
+# Touching one is deadly.
+#  - dig along the path as it winds through the cave, right, left, right and
+#    left again. It crosses the Nibblers' burrows: thin ones with one Nibbler,
+#    some two wide, a few long enough to cross the path twice, and chambers
+#    with two or three in them. They can't dig, so wait beside each, out of
+#    reach, until the way is clear, then run. Once you're across, the boulder
+#    over the next cell drops in behind you as you go on, and shuts the
+#    burrow: nothing follows you
+#  - the gems along the path are not nearly enough. A crushed Nibbler leaves
+#    a surprise: push the boulder that shut a burrow back into it, just as
+#    its Nibbler runs below, and step back at once: it lands a moment later
+#  - at the end: dig down beside the boulder and push it into the last
+#    Nibbler's burrow, then step back. A crushed Nibbler leaves a surprise
+name     = Nibbler Alley
+name_de  = Nibbler-Gasse
+hint     = Nibblers eat gems. Wait till the way is clear, then run. Push a boulder onto a Nibbler, then step back at once: it leaves a surprise.
+hint_de  = Nibbler fressen Edelsteine. Warte auf freie Bahn, dann lauf. Schieb einen Brocken auf einen Nibbler und geh sofort zurück: Er hinterlässt etwas!
+quota    = 250
+seed     = 3
+surprise = *d*/*d*/*d*
+
+map:
+################################################################
+######N## ##N ## ##N  N##N## ##N## ##N ## ##N##    ##N## #######
+###### o# o#  o# o#    o# o# o# o# o#  o# o# #o    o# #o o######
+#12... .. ..  .. .*    .. .* .. .. .*  .. .. *.    .. *. .....##
+###### ##*##  ## ##    ## ##*## ## ## *## ## ##   *## ## ####.##
+###### ##N##  ##N##    ## ##N## ##N##  ##N## ##NN N## ##N####.##
+############################### #############################.##
+############################### #############################.##
+#######N##  ##N## ##NN N## ##N#   ##N##N##N## ##N  N##N######.##
+######o o#  #o #o #o    #o #o o   #o #o #o #o #o    #o ######.##
+##..... .*  .. .. *.    .. *. ..  .. .. .. .. ..    .. .......##
+###.### ##  ##*## ##    ## ##*#   ## ## ##*## ##    ## #########
+###.### ##N ## ##N##    ##N## # N ## ## ## ##N##    ## #########
+###.################################### ########################
+###.################################### ########################
+###.## ##N##  ##N## ##NN N## ##N## ##N#   ##N##    ## ##########
+###.## o# o#  o# o# o#    o# o# o# o# o   o# #o    o# #o########
+##.... .. ..  .. .* ..    .* .. .. .* ..  .. *.    .. *.......##
+######*## ##  ## ## ##   *## ## ## ##*#   ## ##    ## #######.##
+######N## ##N ## ##N##    ##N## ##N## # N ## ##N  N##N#######.##
+############################### #############################.##
+############################### #############################.##
+#############N## ##N ##    ##N#  ##N##  ##N##    ## ##N######.##
+############o #o o#  #o    #o o  #o #o  #o #o    #o #o ######.##
+####X ...*... .. .*  ..    *. .. .. *.  .. ..    .. .. .......##
+#####. o..### ##*##  ##    ## #  ##*##  ## ##   *## ## #########
+#####. ...### ##N##  ##NN N## # N## ##N ## ##N  N##N## #########
+#####. ...######################################################
+#####.N...######################################################
+#####. ...######################################################
+################################################################

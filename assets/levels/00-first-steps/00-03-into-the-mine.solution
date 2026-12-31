@@ -1,0 +1,16 @@
+# The ledges, the gallery and its emeralds, the gems up top, the red door; the
+# presses, the yellow key, the Glimmerbug, its gems; the yellow door, the gem mill,
+# the emeralds and out.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+r6 d3 r .6 u2 r8 d2 u l4 d r6 .6 u2 r7 d2 r2
+.6 u l5 d r5 .6 u2 r5 d2 r3 .3 r4 .3 r5 .3 r5
+.3 r3 d2 l8 d3 u3 l9 d3 l7 r3 u r20 u2 r u2 l20
+u2 r17 u r7 .60 l39 r3 d8 l7 u3 r6 u4 l9 d2 l8 d2
+r d r5 d2 r .60 r u7 r22 d2 r20 d5 l19 d l31 d
+r .4 u r5 d r .4 u r8 d l .4 u r5 d r
+.4 u r8 d l .4 d5 l25 .4 l2 r6 d u2 r u2 r25
+d3 l6 d l3 u2 l16 u2 l5 .60 r u r32 d2 r2 u4 r10
+.5 r2 l .20 r2 d4 r d2 l u l u r2 d2 r3 d
+.60 u l3 u5 l u l9 d4 r2 u r d2 .60 u l3 d3
+r4 d2 l41 d r53 .30 r8 d5 l5 d l41 u l3 u3 l3 .60
+d4

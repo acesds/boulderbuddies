@@ -1,0 +1,123 @@
+# Pack 1, level 10: The Sunken Town. The finale: a town that sank into the earth, with
+# new residents in its streets. The gate out is in plain sight on the market square,
+# behind the yellow door. The yellow key is in the bank, and the bank has a red, a
+# green and a blue door. Fetch those three keys in any order.
+#  - the streets: every big building has one round it, one cell wide, with moths,
+#    Glimmerbugs and Termites on patrol. Wait for a gap and slip across, or drop one of
+#    the stones that hang over the streets on them. Every tunnel dug into a street
+#    lets the patrol out
+#  - the market square: the start, the gate, and a well down to the sewer. Over it
+#    the clock tower, its bell hanging on a crumb of earth, diamonds in the attic
+#  - the old houses, west: boulders in the chimneys to crack the nuts below, a stick of
+#    dynamite in a cellar, moths flying round a house, a bakery with powder in the
+#    oven, and the haunted house, full of ghost walls and moths, with the red key
+#  - the sewer, below: moss dripping into a channel of lava, and Glimmerbugs. The
+#    green key is at its west end. Under it three rounds of Glimmerbugs, under
+#    quicksand full of boulders
+#  - the mine, east: galleries under crumble walls, a stamp mill (run along the earth
+#    under the boulders, and they come down behind you through the prism walls), and
+#    the Termites' nest with the blue key at the back: lure them away from the door,
+#    open it, draw them out into the street and slip in behind them
+#  - the bank, deep down in the east: two moths at the door, sixteen strongrooms,
+#    more moths and four Nibblers in the hall
+#  - moss in the earth between the houses and the sewer: it only grows into earth, so
+#    tunnels fence it in and it hardens into emeralds. Left alone, it gets too big
+#    and turns into boulders
+#  - four street lamps. Three stand across from where you want in: in the alley between the old
+#    houses (their patrols leave the outer sides free), east of the Termites' nest (the
+#    way in is on the west side), and south of the bank's doors (for its two moths). The
+#    fourth is in the haunted house's west wall, by the way in: light it from the street
+#    or from inside, and the moths of the upper hall gather there while you run east.
+#    They reach only their own street, and once one is out, the patrol may go another way
+# Nobody gets locked out: every building has a soft spot, a cell of earth in its wall,
+# the keys lie in niches of bedrock where a stray blast doesn't reach them, and the
+# doors stand up to anything. The bank's walls are brick: dynamite is a shortcut.
+# Whatever the digging lets out gathers in the town, and that's what makes the way
+# home hard.
+name        = The Sunken Town
+name_de     = Die versunkene Stadt
+hint        = The town gate needs the yellow key from the bank, and the bank needs the other three. Mind what your digging lets out: you have to come back!
+hint_de     = Fürs Stadttor brauchst du den gelben Schlüssel aus der Bank, für die Bank die anderen drei. Pass auf, was du freilässt: Du musst zurück!
+quota       = 250
+time        = 480
+lantern_time  = 15
+lantern_range = 6
+seed        = 4
+moss_grow   = dirt
+moss_harden = each
+moss_max    = 100
+moss_time   = 26
+drip_time   = 2
+crumble_time= 9
+prism       = 20
+surprise    = *d*/d d/*d*
+
+map:
+####################################################################################################
+#.       L       o..       F       ..............o................@........o...o........*...o......#
+#. ...=o=....... ..o ...n..o=o=..o ..o.........oo...............................*..o......o......o.#
+#. .o.=o=....... ... ...o...=o=... o.........................................................o...*.#
+#. .===.=======. ... .=======.===. .........      L     ..........                     ......*....o#
+#n =           = ... =           = ......... ...===.... .......... ** o   n *   o *  n ..o.@.......#
+#.F=           =F...L=           =Lno....... ..=ddd=... ................o...o................o.*...#
+#. =  *n  nn*  . ... .  *   *n*  = ..*...... .===.===.. .....o.......o............o................#
+#. ======.====== .*. =====.======= o..*..... =   o   =. ............*...#############...o........*.#
+#. =  d     *! = ... = *  *  d   . ..o...... =   .   =. ..........@.....#ooooooooooo#............o.#
+#. ============= ... ============= ......... =       =. ..o...........o.#ooooooooooo#..........o.@.#
+#.       L       ..i       F      T......... =       =. .....*...o...*.................o...........#
+#.............o........*........o...n.....*o =       =.F.........*......#           #....o..*.....*#
+#..o...*....o.*.o...........o.......o....... =       =. ................#$$$$$$$$$$$#..............#
+#o...................o......=.=............. =       =. ...........o....#           #...o@....o....#
+#...     F           .....===o====.......... === . ===. ....o...........#           #............*.#
+#... ===============...*.=   .    =.......*. =       =. *...............#           #..o...*o......#
+#.*. =   =     =   =.....=        .......... =       =. .............o..#...........#...*.....o*...#
+#.o. = d =  d  = d =.....= * n  * =.....o... =   n   =. ....................*.....*o..o............#
+#... =***=*d*d*=***=.no..=====.====.o....... .  *n*  .* ........o...........o.@...........o......*.#
+#... ===.===.===.===.....=  @ d @ =........* ========== ..............o...o...o.....o........d....o#
+#...           F     ....==========o........      L     ...................%.......%.......%.......#
+#....*...o....*...o.*......o............o.......o.....................                           ..#
+#...............................o.................o................... *  o    n   @  **o  *  n  ..#
+#o....o.*.o..........o.*o.....*.......=========...=========...=.....o........................*o....#
+#..*.....o.....................o......=                       =o........o...............@..........#
+#. T     F                   .....o...=  ===           ===    =...o..@.......do................o...#
+#. ...o=================..o. ...*.....=  * *           * * ####............................o......o#
+#. .*=====================.. ..........                    #X##...                         ....*...#
+#. ========================= .o........                    # ##... o  *               * * o...d....#
+#. =     ?     ?F    ?     = ......*..=                    #Y##...o..*.o..#~~~~~~~~~#..........o...#
+#o .     ?  *  ?  d  ?     = .........=   12     ===          =......oo...###########...o..........#
+#. =  ?  ?  ?  ?  ?  ?  ?  = ..*..o..o=         =   =         .....................................#
+#. = F?     ?     ?     ?  = o........=  ===    = . =   ===   =....             L             .....#
+#. i  ?  d  ?  *  ?  *  ?  = .........=  * *    = . =   * *   =..d. ========================= ...o.#
+#. =?????????????????????  = .o.......===========...===========o... =                       = .*...#
+#. ####     ?      ?       = ....o................................. .   T     T       T     = i....#
+#. #r    ?  *   ?  d   ?   = n.o....o......o.....= =....o....o..... =      T     T     T    =Fo...o#
+#. ####  ?    F ?      ?   =F...*.o...*.o........= =............... =                    #### ....*#
+#. ========================= ....................= =.*..........*.. =  ===   *d*   ===     b# .o...#
+#o T        L           F    ....................= =........o...... ========================= .....#
+#..*..o.....o.*o..........*........*..o..........= ....*.........o.F            L             .d*..#
+#..........................on*......om...o.....*.= =...............o...o...........o...............#
+#o.............m......on.........................= =..........o......................o.*...........#
+#..o..*......o.....*..............o..............= =..............@.o.......o............o.........#
+#.....o..*...*...........o.........*.............= =..............*...................o.......o*...#
+#..m........o...o*...o.........m...o..............d=..*..*.............o.....*..........o..........#
+#...................................................o..o.*..o...o...o......o.....*o........oo......#
+#.#######################################################o.........................................#
+#.#    ;;;  ;;;; ;;;  ;;;;  ;;;; ;;;;  ;;;  ;;;; ;;;   #....*o. T     L                   F        #
+#.#                                                     #.......=================================. #
+#..        * L      *         *L        *       *       .*......=================================. #
+#.####    ===      ===       ===       ===     ===      #....o..=***=ddd=***=ddd=***=ddd=***=ddd=. #
+#.#g      ===      ===       ===       ===     ===      #..o....=***=ddd=***=ddd=***=ddd=***=ddd=. #
+#.####                                            L     #*.....o=*.*=*.*=*.*=*.*=*.*=*.*=*.*=*.*=. #
+#.#                                                     #.......==.===.===.===.===.===.===.===.==. #
+#.#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#.......=                                = #
+#.#######################################################.o...*o=     F N       F         N      = #
+#..................................................F    #########        =    =    =    =     #### #
+#...OO:O:OO:O:OO...:OO:OO:O:OO:O....:OO:O:OO:O:O...      R G B                                  y# #
+#...   L                L               L            =  #########        =    =    =    =     ####F#
+#... .............. ............... ..............   =  ........=   F            N       F    N  = #
+#... ...*.d.*...*.. .....*.d.*..... ....*.d.*.....   =  ......o.==.===.===.===.===.===.===.===.==. #
+#... .............. ............... ..............      .o......=*.*=*.*=*.*=*.*=*.*=*.*=*.*=*.*=. #
+#...          L                L              L        F.*......=***=***=***=***=***=***=***=***=. #
+#...................................................i..o........=================================. #
+#....................................................*.....o...   T             L                  #
+####################################################################################################

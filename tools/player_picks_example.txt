@@ -1,0 +1,48 @@
+# A pick list for tools/check_player_sheet.py extract: which figure of a loose
+# drawing goes into which cell of the player sheet.
+#
+#   python tools/check_player_sheet.py extract OUT.png DRAWING.png --boxes BOXES.png
+#
+# draws the drawing's figures numbered ROW.NUMBER (rows top to bottom, figures left
+# to right). Then, under a [row] line, one line per pose:
+#
+#   pose = ROW.NUMBER          the figure from the first drawing
+#   pose = 2:ROW.NUMBER        the figure from the second drawing on the command line
+#   pose = ROW.NUMBER flip     mirrored (a side view drawn facing left)
+#
+# Figures from a second drawing are probably drawn at another size. Say how its
+# size compares, by naming one of its figures that's as tall as a figure in the
+# first drawing (both standing upright, say):
+#
+#   [drawing 2]
+#   match = 3.1 1:2.0
+#
+# Rows: franka front, franka back, franka side, tilda front, tilda back, tilda side.
+# Poses: stand, walk1-walk4, push1, push2, reach, crouch, strain, idle1-idle4,
+# struck, ta-da. Every row needs a stand (its size comes from it); poses left out
+# show standing. The game uses push, strain only in side views, idle, struck and
+# ta-da only in front views.
+#
+# Then:
+#
+#   python tools/check_player_sheet.py extract OUT.png DRAWING.png [MORE.png] --picks LIST.txt
+
+[franka front]
+stand  = 0.0
+walk1  = 0.1
+walk2  = 0.2
+walk3  = 0.3
+walk4  = 0.4
+reach  = 0.5
+crouch = 0.6
+idle1  = 0.7
+idle2  = 0.8
+idle3  = 0.9
+idle4  = 0.10
+struck = 0.11
+ta-da  = 0.12
+
+[franka back]
+stand  = 1.0
+walk1  = 1.1
+# ... and so on for the other rows

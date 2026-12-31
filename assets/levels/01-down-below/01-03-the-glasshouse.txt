@@ -1,0 +1,67 @@
+# Pack 1, level 3: the Glasshouse. Fifteen moss beds in three rows under a glass
+# roof. Each bed is brick filled with dirt and a seed of glowmoss, which creeps
+# slowly through the dirt. A bed that is shut in hardens into emeralds, and the
+# dirt spot in its wall turns into the emerald you take to get in. But every bed
+# has a leak, and the race is to get round them all in time:
+#  - a runner of dirt out into a field: dig it through, or the moss gets into the
+#    field, grows too big and the whole bed turns into boulders
+#  - a spout over the goo: dig it away, or the bed drips for ever and never hardens
+#  - the two corner beds at the bottom have a soft floor over a cellar with a
+#    Glimmerbug: leave them, the moss eats down to the bug and it bursts into gems
+#  - the middle bed at the bottom leaks into a long runner in a brick tube; the one
+#    place to cut it is behind the red door, and the red key is in the first bed,
+#    so seal that one first and harvest it while the moss creeps along the tube
+# Rain: the roof drips into the goo between the beds, and the spouts drip too, so
+# cross the gaps when the way is clear. Dirt, gems and boulders clutter the paths,
+# and four Glimmerbugs roam them: drop a boulder on one, or let it touch the moss.
+# Three Nibblers run the paths too, eating any gem in their way, the emeralds of
+# a bed you have opened included: harvest a bed before they get in. Crushed, or
+# hit by a drop, a Nibbler leaves five emeralds.
+# Dynamite in the potting shed can blast a bed that went wrong.
+name        = The Glasshouse
+name_de     = Das Gewächshaus
+hint        = Moss creeps through dirt. Dig each bed's leak before the moss gets there.
+hint_de     = Moos kriecht durch Erde. Grab bei jedem Beet die undichte Stelle weg, bevor das Moos dort ankommt.
+quota       = 180
+seed        = 23
+moss_grow   = dirt
+moss_harden = each
+moss_max    = 22
+moss_time   = 20
+surprise    = *.*/.*./*.*
+
+map:
+#########################################################
+#12 ..!.......*.......!.......*.......!.......*.......!.#
+#= ========;==========;==========;==========;===========#
+#      .. o     ..     o             .....   o .        #
+#  ======..   ======   ..======.. ..====== . ..======...#
+# .=m...=..   =....=   ..=...m=.. ..=m...=   ..=....=...#
+#  ........   .....=   ........ .   .....=   ........ ..#
+# .=.r..=*.   =m.....  .*=....=*. ..=......  .*=...m= ..#
+#  ======..   ======   ..======..   ====== . ..====== ..#
+#  ..       .. ..... .   .....  . .... ...     . ....o.o#
+#....   N . o..      . ....     . ....           L......#
+#....  .. . .....    . .... N   . ....     . .     ...  #
+#....       o          ......   o o ....o. . .     ...  #
+#  ======   ..====== . ..======.. ..====== .   ======.  #
+#  =m...= . ..=....= . . =m...=.. ..=...m=   . =....=...#
+#  .....= . ........     ........ ........ . . =..... ..#
+#  =......  .*=...m=    .=....=*. .*=....=    .....m=...#
+#  ======   ..======    .======.. ..======     ======...#
+#...o..       ...          ....     .. ... . . .  ......#
+#.*...... .   ..L      ....   ...   ...... . . ..  .....#
+#....*o.. . .....**.   ....   ... ... L... . . ..  ..oo.#
+#  ...... . o ......   .... ..... ...  *.o . . ..   ... #
+#  ======   ..======     ======.. ..====== . . ======.. #
+# .=...m=   ..=...m=     =...m=.. . =m...= . . =m...=   #
+#  .....= . ........   . .....=.. . .....= . . =..... ..#
+#  =....= . .*=....= . *.=....=.  ..=......  . =....=   #
+#  =.==== . ..====== . ..=.====   ..======   . =.====   #
+#  #    #     ..   . .  .#.#  ... ........   . #    #   #
+#  # == # . ..o.   . .   #.#R#### .o......     # == #...#
+#  # == . . ....  L. .   #.# #..# .... ...     . == #   #
+#  #   L# . ....   . .   #......# ....  N  .   #   L#...#
+#  ###### * .      . .   #####..#          .   ######..X#
+########~~#~~#######~~~#########~~########~~~~~##########
+#########################################################

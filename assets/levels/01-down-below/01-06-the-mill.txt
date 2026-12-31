@@ -1,0 +1,67 @@
+# Pack 1, level 6: The Mill. A gem works: three millstones (crumble walls) over
+# chutes full of boulders. At the foot of each chute, a crank: stand beside the
+# bottom boulder and reach, and it goes over the edge into a shaft through two
+# prism walls, into the collecting hall below as a diamond; the next drops into its
+# place. All the prism walls wake together and stay awake for 30 seconds, so run
+# the circuit fast: the millstones only drop a fresh boulder every 8 seconds or so.
+#  - the crew: three Termites shut in under the start of the walkway, let out as
+#    you dig past them, so they're all behind you before the first crank. Left
+#    alive, they follow you up to the cranks (dead ends) and into the shafts (where
+#    a falling gem blows up the prisms with them). Open their hole from the yard,
+#    pull back and drop the yard's rocks on them. Or lead them along the walkway to
+#    the mill race at its east end, a pool of goo you go round over the top. Wait
+#    beyond it, and drop into the pit there as they come over the pool: they come
+#    down after you, into it. They come in single file, so it may take two goes
+#  - the third stone is out of true: three prisms in its shaft, and three turn a
+#    boulder back into a boulder. Blow the middle one out with the stick of
+#    dynamite lying beside its shaft, set where the walkway crosses it
+#  - the hall crew: three more Termites in notches in the hall's ceiling. Termites
+#    only go towards you, so while you're up at the mill they press against the
+#    rock; once you're down in the hall they drop out and come for you. The shafts'
+#    last prisms sit right over the hall, so they can't climb in
+#  - the hall's west corner: dirt with more rocks and a bomb, to meet the hall crew
+#  - then down from the race into the hall, the three heaps (a Termite crushed on
+#    one blows it up), and back east to the exit past the crew
+#  - gems in the dirt: a few in the yard, one in each crank, two on the way down the
+#    west side (no further: lower down, you'd wake the hall crew)
+# Quota 80: with the 15 emeralds, two stones make about 83 at most in their 30
+# seconds, all three about 94: some slack for what the hall crew spoils.
+name        = The Mill
+name_de     = Die Mühle
+hint        = Drop the yard's rocks on the crew, or lead it into the race. The mill turns for 30 seconds only. The east shaft has a prism too many: blow one out.
+hint_de     = Wirf die Brocken im Hof auf die Termiten oder lock sie in die Lava. Die Mühle läuft nur 30 Sekunden. Im Ostschacht ist ein Prisma zu viel: Spreng es weg.
+quota       = 80
+time        = 180
+seed        = 1
+prism       = 30
+crumble_time = 8
+
+map:
+####################################################
+#........####%#############%#############%##########
+#.12..*..####o#############o#############o##########
+#........####o#############o#############o##########
+#o.o.*...####o#############o#############o##########
+#.......o####o#############o#############o##########
+#.*......####o#############o#############o##########
+#o.....*@####o#############o#############o##########
+#........####o#############o#############o##########
+#@.*.oo.*### o ########### o ########### o #########
+#........###.# ###########.# ###########.# ####.*.*#
+#o..*.*.o###*#$###########*#$###########*#$####....#
+#...o....###.# ###########.# ###########.# ###.....#
+#............. ............. ............. !...#~#.#
+##.######TTT## ############# #############$###.###.#
+##*########### ############# ############# ###.###.#
+##.########### ############# ############# ###.###.#
+##*########### ############# ############# ###.#####
+##.###########$#####T#######$####T###T####$###.#####
+##...@.o..                                       ###
+##..o....o                                       ###
+##....o...                                       ###
+##........                                       ###
+##########                                       ###
+##########                                     X ###
+####################################################
+####################################################
+####################################################

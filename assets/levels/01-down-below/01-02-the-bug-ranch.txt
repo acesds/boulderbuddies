@@ -1,0 +1,74 @@
+# Pack 1, level 2: the bug ranch. Big fenced paddocks of dirt with loops of
+# track cut through them, and herds running laps on the tracks. Hunt them:
+# dig shafts above a track and drop boulders on what passes, push things in,
+# reroute the herd with your own tunnels (they follow any wall, yours too).
+# Most tracks have traps ready: a boulder (or bomb) on a dirt cap over a short
+# hole above it. Dig the cap from beside it as a bug comes by. Loose boulders
+# all through the dirt make more, and nuts wait to be cracked, many of them one
+# cell of dirt under a boulder.
+#  - the farmyard: the way in, and a stick of dynamite
+#  - the range: seven Glimmerbugs on two loops
+#  - the moth woods: Flutters on three loops. Two circle the brick vault with
+#    the yellow key: a moth killed on that loop blasts the vault open
+#  - the stampede, behind the yellow door: eight bugs round a double-width
+#    gallery; bombs in the dirt, bomb traps and boulder traps
+#  - the deep range: bugs on two racetracks, and the barn loop where moths
+#    circle the barn with the red key: anything killed there breaks in
+#  - down below: three Glimmerbugs on a track of their own, under and over
+#    more traps; the powder vault, full of gems: blast it with the dynamite,
+#    and the exit behind the red door
+# Every vault and the barn also have a soft spot, a cell of dirt in the wall
+# (bugs can't pass dirt): a lost moth or the dynamite used elsewhere never locks
+# anything away. The blasts are the shortcut.
+name  = The Bug Ranch
+name_de = Die Käferranch
+hint  = Bugs follow any wall, yours too. Dig shafts over their tracks and drop boulders on them as they pass.
+hint_de = Käfer folgen jeder Wand, auch deinen. Grab Schächte über ihren Bahnen und lass Brocken auf sie fallen, wenn sie vorbeikommen.
+quota = 110
+seed  = 12
+
+map:
+####################################################################################
+#12 ............=o...*o.o..o.o....o.............o.=*..o..*.*o..oo..o..o..d.........#
+#........d......=....................o.o.*..*.....=...o............................#
+#...o...........=..... ...... .......@..o.........=............. .. .......       .#
+#.*..........o..=..     L         ...............o=...........    F      .. ..... .#
+#...............=.. ............. ... .. .........=.        .. ========= .. .o... .#
+#.......*..n....=.. .*........o..       L       ..=. ...... .. =       = ..F...o. .#
+#o..o.............. .o........... ............. .*=. .o.o.. .. =       . .. .n... .#
+#................*. ....o.o.*.n..L..o...o...... ..=. ......F.. =dd y dd= .. ..*..F.#
+#..!........o..*... .n........... .........oo..L....F..o.o. .. ========= .. ..... .#
+#....*..*.......=.. ...... ...... .*.o..o.o.... .... ...... ..      F    .. ..*o. .#
+#....n..........=..   L           ....o.....n.. .d.. ...... ............... ..... .#
+#.o...*....*n...=......... ...... ........ .... ..=. ......        F        ..... .#
+#.............o.=.....o... ......     L     L   ..=.        ...............       .#
+#...............=.o..........*.o..................=.....o........o..*.o..*.........#
+#=======Y==========================================================================#
+#...o... ..oo.o......*..@....*.o....o.....=..*..o..o.o...o....o...*.......o.*.....o#
+#*........................................=.......................o.oo..o......o...#
+#........... ........... ...... .... ...d.=........ ..... ........................*#
+#...      L                            ...=..L  L        L     ..... ... ..........#
+#*..  L                                ...=*. ....... ........ ...    F    F   .o..#
+#...  ............  ...o.............  ...=.. .o..... ......*. ... =========== ....#
+#...  ....o.....o.  ......oo.....o.o.L ...... ..o.oo. .......o ... =         = .o..#
+#...  ...@*....o..L ........@.....o..  ..o... .n.....L........     =         = ..o.#
+#...  ..@....o....  ....oo.n.*..*....  ...... ....... ..oo...n ... =         . .n..#
+#.*.  .........n..  ..............n..  ...=..L..*oo.. ....@o.. ... =         = o...#
+#...  .. .........  ..... ........... L.o.=.. ....... ........ ... =*** r ***= ....#
+#...                                   ...=.. ... ... .... ... .o. =========== .o..#
+#o..        F       L         L        ...=..     L         L  ...          F  ...d#
+#.......................................o.=........................................#
+#....*.o.*..o....................*........=....*.....*............o..........*.....#
+#============================...===========================...=====================#
+#...............*.....................o...*.o....o.................................#
+#...o...................o......o.......................*.o...======================#
+#....o............................o... ..... .........o......=                    =#
+#.......=============...n..........     L          o.....o...=                    =#
+#.*..n..=           =.......o..o... .......o....o. ...n......=                    =#
+#.......=           ........o...... ...oo......... ...*.....R                     =#
+#.......=           =..o..o.n......L..*.......o... .......o..=                    =#
+#......o=d*d*d*d*d*d=.......*...... ...n.d*....... ..........=                    =#
+#.......=============.............o .......... ... o.....on..=                  X =#
+#....*...o................o....o...            L   ..........======================#
+#..................................................................................#
+####################################################################################

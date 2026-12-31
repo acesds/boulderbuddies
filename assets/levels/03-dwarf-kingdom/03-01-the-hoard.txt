@@ -1,0 +1,67 @@
+# Pack 3, level 1: The Hoard. Eight dwarfs, and one chest for all of them, in a fortress in the
+# middle. Every dwarf on the screen sees whoever robs it, walls or not, and is after them with
+# his pickaxe for twenty seconds, as fast as the buddies. Termites, moths, Nibblers
+# and a beetle roam the tunnels, which run in loops round everything.
+#  - two dens let out more of them: a dwarf who comes for the nut in the floor of one lets out what's
+#    in there
+#  - the Nibblers eat the gems, so every one costs
+#  - four tunnels lead out. A rock rests on a plug of dirt over each: dig it out as you run
+#    (reach up, and go on), and it falls behind you. That works once for each tunnel. A rock
+#    in the way can be pushed back in, all the way to the chamber
+#  - four strongrooms in the corners: push the rock on the ledge down the chute onto the bomb
+#    in the roof. The dwarfs come for the gems as soon as there's a hole, so it's a race, and
+#    what they win is in the chest
+#  - four pockets of gems at the sides, two presses with hard nuts, north and south of the
+#    fortress, and a passage with two red doors, where neither monsters nor furious dwarfs get in
+#  - weapons against the horde: rocks and bombs on plugs of dirt over the tunnels, to drop on
+#    whoever comes after you, and sticks of dynamite beside them
+name    = The Hoard
+name_de = Der Hort
+hint    = Rocks on the ledges open the strongrooms. Rob the dwarfs' chest while none of them is on the screen. If they see you, run! Dynamite helps.
+hint_de = Steine auf den Simsen öffnen die Kammern. Plündere die Truhe, wenn kein Zwerg im Bild ist. Sehen sie dich, lauf! Dynamit hilft.
+quota   = 170
+time    = 300
+dwarf_anger = 20
+termites = sideways
+
+map:
+############################################################################
+#o..................................      o................................#
+#.              N                  . 12       D   F                       .#
+#. ................o o ..o. o  ..  .o....!.. ...n.*.o.. o........ .n.o... *#
+#. .   o           * ..#####*.... .o##o##... ..*#####.. ..          o   . .#
+#. .###### #######..  .#TTT#....o ..##o##o . ...#FFF#.. . ####### ######. .#
+#. .======@=======..F..#T T#..... ..##.##... ...#F F#.. ..=======@======. .#
+#. o=.*.*.. *.*.*=.. ..##n##..*.. ..#   #oo. ...##n##.. ..=*.*.*...*.*.=. .#
+#.  =n.d *.d.*.d.=.. .o##.##..... .   h  ... .*.##.##.  ..=.d *.d.* d .=. .#
+#. .=..*.*.*.*.*.=.. o...o...@... ..#####.*.N.@...o.*.. *.=.*.*.*.* *..=. .#
+#. .==============.. ............ .......... .......... ..==============. .#
+#         T             N                                         T       .#
+#* ...o..... ..*.... o.......o.o.......... .*..... .. . ......o.......... .#
+#. .####.###o###.... .################################. .o*.####.###.###. .#
+#. o#.*.d.* *..#.* . .######o##################o######. *...#.*.d.*.* .#. .#
+#. ..* *.* d.*...o.. .######.######      ######.######. ..o..* *.*.d * .. .#
+#. .# *.d.*.*..#...! n              D  D              o !*..#.*.d.*.*..#. .#
+#. .###.####.###.... .#############      #############. ....###.####.###. .#
+#.          F        *#############  C   #############.             F     .#
+#. ..####.###*###o.. .#############      #############. ...####.###.###.. .#
+#  n.# *.d *.*..# .* .######o######      ######o######. o.o# *.d.*.*..#.. .#
+#. ...*.*.*.d *....! .######.######      ######.######. ..o.*.*.*.d *.... .#
+#.L..#.*.d.*.*..#... .              D  D              . !..#.*.d.* *..#.. .#
+#. .@###.####o###... .################################. .o.###o####.###@. .#
+#. ................. .................................. ................. .#
+#o                                                                        .#
+#  .. .............. ...o.......* .o.......o oo###. o.. ....... .o..*.o.. *#
+#. .   o          .. ...........! .....oD .. ..#r.*.... ..o         o   . *#
+#. .###### #######..  ##########  . . ... .. ..###.....  .####### ######. .#
+#. .======@=======..  R  *d*   R  n.##o##.o!  ...o.. .. ..=======@======. .#
+#.T.=.*.*...*.* *= . .##########. o.##o##..  ....  .... ..=* *.*...*.*.=oT.#
+#. .=..d *.d.*.d.=.  .o.......... o.##.##... ...*..o..n  .=.d.*.d.*.d..=. .#
+#. .= .*.*.*.*.*.=o.  o.*........ ..#   #... ..*....... ..=.*.*.* * * .=. .#
+#. .==============.. .. *.o.o..oo .*  h  .@. .o....*.o. .*==============. .#
+#. ................. .!.......D . ..#####... .......... ................. .#
+#.                                                                         #
+#. ................. ...D ....... .......... .......... ..............####.#
+#                                                                    .#...o#
+#... .n........... ..o .............o..o.o.......*...  o...........*.....X.#
+############################################################################

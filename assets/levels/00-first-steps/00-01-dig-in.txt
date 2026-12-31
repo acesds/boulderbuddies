@@ -1,0 +1,31 @@
+# Tutorial 1: dig in. Dig through the dirt and collect all the gems:
+# then the exit opens. Keys open the doors of their colour, and they're never
+# used up (whoever finds one, both buddies can use it).
+#  - the big field: emeralds, a diamond (worth three) and the red key
+#  - the house on the right: each room holds the key to the next one, down to
+#    the exit
+name  = Dig In
+name_de = Buddel los!
+hint  = Dig through the dirt and collect all the gems, then the exit opens. Keys open the doors of their colour.
+hint_de = Grab dich durch die Erde und sammle alle Edelsteine, dann öffnet sich der Ausgang. Schlüssel öffnen die Türen in ihrer Farbe.
+quota = 20
+
+map:
+####################################
+# 12...................#.......*.y.#
+#   ......*............R ..*.......#
+#.....*................#...........#
+#...............*......#######Y#####
+#.......      .........#...... ....#
+#.......  d   .........#.........*.#
+#...*..............*...#.g..*......#
+#...........*..........####G########
+#......................#... .......#
+#......................#......*...b#
+#......................#.*.........#
+#.......*..............#########B###
+#..............*.......#........ ..#
+#......................#.....*.....#
+#..*.................r.#.........*.#
+#......................#..X........#
+####################################

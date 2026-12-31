@@ -1,0 +1,79 @@
+# Pack 2, level 3: Sweet Tooth. The Nibbler is your digger. Three pantries sealed in
+# bedrock, each with a Nibbler inside; buddies can't get in, but stones can, down open
+# shafts with one cell of quicksand. A Nibbler runs straight on until something stops it,
+# then picks a way at random: shut it in where the only way on is through the sweets.
+# From the moment it starts to run you can count on it, so that's when to push.
+#  - at the end of every pantry: a bomb on an emerald (eaten, it falls and blasts the way
+#    in for you), then two boulders on another (they fall in behind the Nibbler and jail
+#    it), and a shaft over the jail for the stone that crushes it. Rock, not brick, under
+#    those boulders, or they'd roll out through the hole
+#  - pantry 1 (top left): an upright lane, one stone. It comes to rest on brick, rolls into
+#    the lane and drops to its foot, so the Nibbler stops one cell higher, at the sweets.
+#    Push while it's on its way up; if it's below, the stone crushes it
+#  - pantry 2 (top middle): two stones, one beyond the hatch, one behind the Nibbler. Too
+#    late, and it's shut in on the wrong side, where a second hatch leads the long way
+#    round. A second bomb in the floor opens the Termites' nest next door; a crumb of earth
+#    in the lower corridor holds them until you dig through to the diamonds
+#  - the corridor under it: go in along the lower row, come back along the upper, and dig a
+#    stone loose when the Termites are under it. One can blow up all three
+#  - pantry 3 (below): the same trap with a longer way to fall
+#  - a crushed Nibbler costs that pantry, not the level: without pantry 3 there are still
+#    more than 150 gems to be had
+#  - the kitchen (right): three burrows, a stone over each end. Dig from outside the end
+#    and step back
+#  - the larder (in the yard): a winding passage with twelve diamonds and a thief, a loose
+#    Nibbler. About half of them are left after two minutes. Five stones hang over it
+#  - the yard and the cellar: dirt, rocks, nuts, and the exit
+# A crushed Nibbler leaves 19 gems. Measured with 400 timings for each pantry: pushed within
+# a third of a second of the start, the stones work 97 times in 100 or better, and the
+# Nibbler is then done in about eleven seconds.
+name     = Sweet Tooth
+name_de  = Naschkatze
+hint     = Nibblers eat gems and run until something stops them. Push as one starts to run: the stone lands behind it, and it digs the way for you.
+hint_de  = Nibbler fressen Edelsteine und rennen, bis etwas sie stoppt. Schieb, wenn einer losrennt: Der Stein fällt hinter ihn, und er gräbt dir den Weg frei.
+quota    = 150
+surprise = *d*/ddd/*d*
+
+map:
+##########################################################################
+#..........o....n....o.... . . o......... ......  o..o........o.o..o...oo#
+#.12. . .......n...o.*........ * .. o........o.o.. ....n. ............ ..#
+#........*...................o................... ...... ........o .....o#
+#......o .  o......o...n..o.*......... .......on.. ....................n.#
+#........o...... .......n..........o.....o.......... ..o...... .... ..o..#
+#......o....o..... .. .. .on.*o... ......o. .......... ... ..*.*n......o.#
+#.#####################.##################################################
+#.#####################.###############################. ................#
+#....................................................##..o..........o....#
+#.......o .....o .......................o o ...o ....##................. #
+#.####### ###### ######.################# # #### ######..      N     ....#
+#.#######: ##### ######.#################:#:#### ######..................#
+#.#######  ##### ######.############## N    #### ######...... ...........#
+#.#######=N####o:######.################*#*##### ######....o..........o..#
+#.######## ##@#o =#####.################***##### ######..................#
+#.#dddddd. ******=#####.##################*####o:######....      N     ..#
+#.######## #===#==#####.##################*##@#o =#####..................#
+#.##########.....######.###########dddddd.*******=#####.......*..........#
+#.##########.....######.###o##o##o##########==@########..o..........o..*.#
+#..............................................= TTT###..................#
+#..............................................########..      N     ....#
+#.#####################.###############################..................#
+#........................................................................#
+#...............o o ...o ...........o ...n...n.......n..........*o o...o.#
+#.############### # ###. ##########.....o. ... .. ...o......o.....  .....#
+#.###############:#:###. ##########..............................o.....oo#
+#.############### # ###. ##########...   d  ....      ....  d   .... ....#
+#.########### N     ###. ##########... .... .... .... ..o. .... ....d..on#
+#.##############*#*####. ##########...d.n.. .... . .. .... .... ..n. ..o.#
+#.##############***####. ##########... .=..d....d....N..n.d.. .d.... ... #
+#.################*####o:##########... .... ..o. .... .o.. .... .o..d....#
+#.################*##@#o =#########...d.... .... .... .... .... .... ....#
+#.#########dddddd.*******=#########... ....   d  . ..      ....  d   .* .#
+#.##################===#==#########.n....................................#
+#.##################...o###########............=...........*..o..o....o..#
+#.##################...*###########...*....o........o......... ..........#
+#.##################...############.n .*... o...n.......... ...*n........#
+#......................................n..o.....o.o.n............ .*.....#
+#......................................n... .o*. ...=........... no..oo..#
+###################################..o.n.....no.*o....o..n...o.... ... X.#
+##########################################################################

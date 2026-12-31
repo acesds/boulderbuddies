@@ -1,0 +1,63 @@
+# Pack 2, level 2: Night Watch. A museum guarded by moths. Flutters keep the wall on
+# their left, so whoever changes the walls changes their rounds. Only buddies go through
+# doors; any hole you dig, the moths can use too. All cases hold one gem, flush with the
+# wall, so there's nowhere to hide.
+#  - the hall (rows 16 to 18): dirt, the red key, doors to all rooms. The other keys are
+#    in the cellar, bottom right, so the rooms can be done in any order
+#  - the red room: one moth, to watch how they fly and take its cases behind its back
+#  - the yellow room, the cage: four moths on the outer wall. Go in by the door, two steps
+#    to the corner, reach down for the dirt over the trapdoor, and out again: from now on
+#    they fly down into the cage and back out. Wait at the boulder outside until all four
+#    are in, and push it: it drops into the shaft and shuts them in
+#  - the green room, the shutters: six moths, and the cases are in the gallery's floor.
+#    Push in the boulder at one end, wait until the gallery is empty, push in the other.
+#    Then take the door in the middle
+#  - the blue room, the garden: five moths on a short round. Dig a loop through the
+#    garden next door, then the two cells of dirt between them (from the garden's side),
+#    and leave by the garden's door. They now fly the long way round, with gaps
+#  - the cellar: dirt, rocks and nuts (six presses), and the exit
+# The rooms hold 77 gems. The solution gets 107 in all; a bot that just dodges the moths
+# gets no more than 9 out of any of the three guarded rooms.
+name    = Night Watch
+name_de = Nachtwache
+hint    = Moths keep the wall on their left. Change the walls, and you change their rounds: lock them in, shut them out, or send them the long way round.
+hint_de = Falter haben die Wand immer links. Wer die Wände ändert, ändert ihre Runde: Sperr sie ein, sperr sie aus oder schick sie auf einen Umweg.
+quota   = 95
+
+map:
+################################################################################
+################################################################################
+################ F       F     #################################################
+################ #d#d#d#d#d#d# ################# F      F       F    ###########
+################ ############# ################# ################### ###########
+###          ### ############# ################# ################### ###########
+### #*#*#*## ### #############F################# ################### ###########
+### #d#d#d##F### d###########d ################# ###################F###########
+### ######## ### ############# ################# ################### ###########
+### *######* ### ############# ################# ################### ###########
+### ######## ###         F     o               # ################### ###########
+### ######## ###############Y#.############.## o        F       F    o  ########
+###          ###############.#            #.######d#d#d#d#G#d#d#d#d####.########
+#####R######################.##           #.##############.############.########
+##### ######################.##           #.##############.############.########
+##### ######################.##############.##############.############.########
+#................. . .. .....*. .. ................ ......*..... ... ... .  ...#
+#.12.r....... ........... ......  ......................  ......... .......*.. #
+#.................. *...*..... ................... ......... .*........*.......#
+########.###############.###############.#################################.#####
+########.###############B###############.#################################.#####
+########B#######........ ........###............==............==...............#
+#### F   F    ##.................###... .......n==.... .. ....==.oo.o....on.o..#
+#### #d#d#d##F##..*.........*....###no....... . ==..o........*==n.......... ...#
+#### ######## ##.................###........y..*==....o. ..nn.==...o. .........#
+#### ######## ##.................###..o.... ...o....n..o......n........nbo  ...#
+#### d######d .........*.........###...... .....  ..=......o... ...n..*...n..o #
+#### ######## ##..............*..###..n..... o*o...n  ...*.........=.. ......o.#
+#### ########F##...*.............###..=....................n.o............o...o#
+####     F    ##.................###....o .*.........o==o..=...o....==.......o #
+################.....*...........###....o..o..o.......==n.. o.n.....==....n....#
+################.................###....... ....oo...*==*.g... ...on==. ..=....#
+################.*........*...*..###.....*.o*.n...o .*==..n...n.....==.........#
+################.................###.. ..... .=.o.....==..**..*.n...==......X..#
+################################################################################
+################################################################################

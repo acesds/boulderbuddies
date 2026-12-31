@@ -1,0 +1,72 @@
+# Pack 3, level 4: Hothead. Make him angry on purpose. A calm dwarf never goes under quicksand with a rock
+# in it. A furious one digs straight through it after whoever robbed him, and cracks every nut in his way.
+#  - four mines, each with its own dwarf (the one at the bottom left has two). Dynamite lies in the
+#    corridor under his floor and in the way into the closet: no dwarf gets past it, buddies just take it, so
+#    until then he stays at home, and off the nuts. Rob his chest, go through the door in the floor and
+#    along the corridor to the closet at the far end. The quickest way to you leads him through the nuts, and he pockets the opals
+#  - then either catch him with dynamite (he leaves all he carried), or shake him off, let him bring it all
+#    home, and rob the chest again. The corridor has a second door, to the outer tunnel
+#  - acid drips into three of the corridors, and in the bottom right one it rains rocks
+#  - in the middle three more dwarfs gather the loose gems into the big chest at the bottom. It has no
+#    door to hide behind: rob it, then run for the exit
+#  - the way to the exit is the long gallery at the very bottom, with rocks over dirt all along. They fall
+#    behind you, into pits, and onto whoever's after you
+#  - the outer tunnels are filled with dirt, so no monster gets in there until someone digs
+name    = Hothead
+name_de = Der Hitzkopf
+hint    = Only a furious dwarf dares to go under the quicksand to the nuts. Rob him, hide behind the doors in the far closet, and he digs his way to you!
+hint_de = Nur ein wütender Zwerg traut sich unter dem Treibsand durch zu den Nüssen. Beraub ihn, lauf durch die Tür nach hinten, und er gräbt sich zu dir!
+quota   = 210
+dwarf_anger = 20
+termites = sideways
+moss_grow = drip
+drip_time = 4
+crumble_time = 10
+
+map:
+################################################################################
+#................................ ...      ... ...........O:O:O:O........ *....#
+#................................ .@. 1  2 .o. ......................* ........#
+#.##############################. ...      ... .##########..d.d..#############.#
+#.#####################d.n.*..*#. ...... ..... .#*..*.n.d#####################.#
+#.#d.*.........######O#..*.*.*.#. ...*.. .OOO. .#.*.*.*..#O#######........*.d#.#
+#.#...*....... hnhh  . *..n..*.#. ..o...r..... .#.*..n..* .  hnhnh ......*...#.#
+#.#..........*.###### #   D C  R. ...... .. .. .R  C D   # #######.*.........#.#
+#.# ####################R#######. ...i.. .. .. .#######R#####;######;####### #.#
+#.#!#################### #######. .   .. ..*   .####### ##### ###### #######!# #
+# R                     !#######.   ...* *...  .#######!                     R #
+# ##############################. ...... ..... .#############~######~######### #
+#.############################%#. ...... .o... .##%###########################.#
+#............................. .. ..*... ..... ... ............................#
+#                   T                                       T                  #
+#........... ......o..*...*.o#~#. . .... ..... ..#~#......... ...*. ......... .#
+#.o....o...* *...........n....#.. ....*. ...*  .. #. *.*.*...*.*... n.o... ..o.#
+#.....o... . *.:O:. .o.*......... .:O:.. *.*.. ..*...!.. . ....:O:. ...o:O:....#
+#..n......*. ...d...*#;#.......*n ..d... ....* .*..o. *.#;#.....d.. . ...d..*..#
+#...........  ..... .*  .. ...... ...... ..... .......... ....*.... ...........#
+#                                             F                                #
+#........... ..o!...*#~#......*..  ...o. ...*. ... .. ..#~#.... ..  ...........#
+#..n.*....@. ....*. ..#...*.....o ...... ..... .@....... #....*!*.. *...@... ..#
+#. .o:O:.... ...*........:O:.. .! *.@..o o:O:. ....*.:O:.........o. ...*.. .n .#
+#.o...d..   L.*.......... d....*oF...... n.d..  ...*..d...n.. ..... .........o.#
+#. ...*.#;#. . . #%#*.. *.......! .....* .....  ..... ...... #%#*.. .#;#..*....#
+#.......o .. n*... ...*.... .. .. . .. . ....  ......o..*.. .. ..n. .. ........#
+#     T                                                F                T      #
+#.......#~#......#~#............. ...... o.o.. ..............#~#.....#~#.......#
+#.##############################. ############ .##############################.#
+#.#####################d.n.*.D*#. ############ .#*..*.n.d#####################.#
+#.#d.*..@...#######O#O#..*.*.*.#. #....dd....# .#.*.*.*..#O#O#######...@..*.d#.#
+#.#...*.... hhnhh  . . *..n..*.#  #.*.*..*.*.# .#.*..n..* . .  hhhnh ....*...#.#
+#.#.......*.####### # #   D C  R. #..........# .R  C D   # # #######.*.......#.#
+#.# ##########;#########R#######        D      .#######R#####%######%####### #.#
+#.#!########## ######### #######. #..*....*..# .####### ##### ###### #######!#.#
+# R                     !#######. # D      D # .#######!                     R #
+# ############~#################. #####C###### .#############~######~######### #
+#.##############################. ############ .##############################.#
+#................................ ..*..!...*.. ................................#
+#################;###########;#################;###########;################## #
+########o#####o## ##o#####o## ##o#####o#####o## ##o#####o## ##o#####o######### #
+#X      .     .     .     .     .     .     .     .     .     .     .          #
+######## ##### ##~## ##### ##~## ##### ##### ##~## ##### ##~## ##### ###########
+################################################################################
+################################################################################

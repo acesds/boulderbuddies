@@ -1,0 +1,71 @@
+# Pack 3, level 8: Locked Out! Calm dwarfs have keys to every door, furious ones can't be bothered with them.
+# So rob their chest (there are 15 gems in it from the start), slip through a door, and the room behind it is
+# yours for twenty seconds. Look first who's in there: he'd be locked in with you.
+#  - six rooms round a big hall. A stick of dynamite in each way in keeps the dwarfs out until you take it,
+#    so you decide when a room opens
+#  - top left (red): gems under rocks, and the yellow key. Top middle (red): hard nuts, with rocks to crack
+#    them, or let a calm dwarf do it. Top right (yellow): two beetles on a track, with rocks over it, and the
+#    green key
+#  - bottom left (green): gems on shelves, two Nibblers shut in beside them, and the blue key. Bottom middle:
+#    two doors, red and yellow, so there's always another way out. Bottom right (blue): the richest, with bombs
+#  - a stone roof over every way in: a rock in there would lock a buddy in for good. No Termites for the same
+#    reason: one waiting outside the only door does it, too
+#  - the hall is full of nuts, so the nine dwarfs always have something to do, and of moths and Nibblers.
+#  - nothing done at all, the dwarfs get about 120 gems, from the hall
+name    = Locked Out!
+name_de = Ausgesperrt!
+hint    = Furious dwarfs can't open doors! Rob their chest, slip through a door and grab all you can before they calm down.
+hint_de = Wütende Zwerge kriegen keine Tür auf! Plündere ihre Truhe, schlüpf durch eine Tür und schnapp dir alles, bevor sie sich beruhigen.
+quota   = 350
+chest_gems = 15
+dwarf_anger = 20
+termites = sideways
+surprise = *.*/.d./*.*
+
+map:
+################################################################################
+#....o...o...o...o...o....#..o...o...o...o...o...o..#..........o....o....o.....#
+#..*.d.*.d.*.d.*.d.*.d.*..#.........................#..........................#
+#.........................#..h.*.n.*.h.*.h.*.n.*.h..#........ L            ....#
+#.o.o.o.o.o.o.o.o.o.......#..#...#...#...#...#...#..#........ ##.*.d.*.d## ....#
+#.*.*.*.*.*.*.*.*.d...y...#.*...d...*......*..d...*.#........ #*d*.*.*.d*# ....#
+#..................###....#...o....o..###..o....o...#....###. ####.##.#### ....#
+#..o...o...o...o...   ....#...........   ...........#....   .           L  ....#
+#..d...*...d...*...# #....#...h.*..n..# #..n..*.h...#g...# #...................#
+####################!##################!##################!#####################
+#################### ################## ################## #####################
+####################R##################R##################Y#####################
+#... ...n. ..o....*. .................. .....n.oo....o...o n. ......o..........#
+#.....                              N                 N     F     F       .....#
+#....... ........ .......... .F........  .....n. .n...... .n. ........ *.......#
+#....... ........ ............ ......o. n..* D.. ...n...*.*.. ........ ........#
+#....... .....n.. .D....n .... .... ... ........ ..*......... .n... .. .n......#
+#....... ........ ............ . ...... .......nF.......... . .......oN........#
+#....... .n.n.... ...n.......n ...##### #####... ..d...o.....  ....... ...... .#
+#..... . ........ *...d....... ...#         #*.. .. . ..* o . n*..n... .*o.....#
+#     r. .....@.. .........o . ...# D     D #..* * o.......*. ..@.n... ........#
+#      . ........ ........ ..n ...#         #.n. ........o*.. .*...... ...     #
+# 21   .                   D                        D           L        .    X#
+#      . .n...... . .....d.... ..n#         #... .........n.. n..d.. . .o.     #
+#      . ... o... . .......... ...#    C    # ..F. .no.... .. . n..n.. ... ....#
+#*...... .. ..n.. . .....  .*. ...#  D      #... .. ....o. .. . ..n ..   ..n*..#
+#*...*.d *.**.... ....n.... ..F...###########... ...n.*......N........ nn*... .#
+#....... .....n.. .n.... ..... ................o ............  ....... . ..*...#
+#. .n... .......nF.........o*. .........n....... ..*......D*. ....*.o. n.......#
+#....*.. ........ ..n.o..n.... .*D....*...*...*. .... ....... n....... . ......#
+#....... ...o. .. ...n....on.. .........o .....n . .o on..n.. ....o*.. ..*.....#
+# ...... .n...... *###........ .###.......o.###. n.......###. .*...... ...n.. .#
+#.....                  L                         F N           F         ....*#
+#..................# #..........# # ...o....# #.......*..# #.. ... .. ....n*...#
+####################G############R###########Y############B#####################
+#################### ############ ########### ############ #####################
+####################!############!###########!############!#####################
+#..................   ....#.....   .........   .....#....   ...................#
+#.* * d * * d * * d *  ...#.........................#.........@..@..@..@.......#
+#.#####################...#.*.o.*.o.*.o.*.o.*.o.*...#..u..d...d..d..d..d...u...#
+#.* d * * d * * d * *  .N.#.d...*...d...*...d...*...#..........................#
+#.#####################...#.........................#...o.o.o.o.o.o.o.o.o.o....#
+#.  * * d * * * d * *  ...#..o...o...o...o...o...o..#...*.d.*.d.*.d.*.d.*.d....#
+#.#####################.N.#..*.n.*.n.*.n.*.n.*.n.*..#..........................#
+#.b.......................#..d...u...d...u...d......#..u.....@....u....@....u..#
+################################################################################

@@ -1,0 +1,24 @@
+# The yard, race A, hall 1, race B, the bottom hall, the little hourglass; the green key and
+# up the shaft, starting the great hourglass on the way; the keys (right, left, bottom), the
+# three gates; wait for the sand to run out, loot the heap from the top, and out.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+u d l d r d2 l r u r d r2 u r3 d r3
+u r4 u3 r d2 r4 l d2 r d r4 u3 r l u r
+u r d3 r d r2 u r u d r2 d2 l u l u4
+l2 d2 r6 d3 r5 u r u2 d r2 d r d u3 r d
+r u2 r2 d r d3 l u r4 u4 r3 d4 u4 l18 d3 l17
+d2 l16 d3 r2 . r5 d10 l4 d2 l2 d2 r3 d2 l2 d l3
+u2 l d4 r3 d r3 d r5 u r2 u r2 u5 l9 d5 l5
+r5 d r5 d r2 d3 l2 . l4 . l6 d10 r5 d2 r d2
+r3 d2 r2 d2 r4 d r6 d4 u2 l2 u l3 d l4 u l2
+r d3 r2 u3 r6 d4 r5 u5 r11 u r9 u U d l4 d2
+l2 .180 d3 r d2 l2 u2 r2 d2 r2 u2 d2 r2 u d r2
+u r2 d r2 u2 l d l u l3 d u l u l2 d2
+l d u2 l3 d2 u l2 u4 . l5 d2 l2 u3 l12 u29 r8
+R l8 u16 . u3 r19 d r6 d2 r3 d . d r4 . r3
+l8 . l3 r4 d3 r . r2 l3 d2 . d . d . d3
+r2 d2 l2 d l2 d2 r2 d6 r5 d2 l17 u3 .300 d9 l4 u
+l d r u3 l3 d3 l2 u2 d l2 d l u r3 d r
+u2 r4 d r d r d5 l2 u l r3 d r2 u2 d l
+u3 l5 d2 l2 u d3 l3 u d l2 u l u r u r2
+d2 r u l2 d u r3 u2 r4 d u12 r7

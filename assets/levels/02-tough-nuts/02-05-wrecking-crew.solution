@@ -1,0 +1,31 @@
+# The yard and the key; hall A; the four moths; halls B1 and B2; hall C and the fuse;
+# the ledge, the moth ring and the cellar; out.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+d r4 d r4 d r4 u r16 d r d r6 u2 r u r8
+d l r d r2 u r12 u r7 u l2 d2 r2 u2 l4 d
+l13 u l16 u l5 d l17 d r4 u r12 d2 r3 d r2 u2
+l4 u l8 d l9 d l4 d l4 d l3 d2 r10 d r7 d9
+.10 u10 l11 d2 .5 R u .8 d r2 d5 l2 u l u l
+u d3 r6 u r u r u d3 l4 d6 l u4 r u7 l2
+u2 l6 u5 r28 d r3 d r u2 l21 d l6 d l2 d l3
+d2 r10 d r7 d11 r . u3 r11 l6 d3 D u3 l5 d3 l
+.2 u11 r12 d .77 R u .8 l2 d r2 .4 R u .8 d
+r2 d4 l2 d l2 u2 d l u l u d3 r4 u r2 d7
+. u11 l2 u2 r9 d r9 d11 l . u3 l8 r5 d3 D u3
+r3 d3 r .2 u11 l9 d .10 L u .8 r2 d l2 .41 L
+u .8 d l2 d4 r2 d r2 u2 d r u r u d3 l4
+u l2 d5 u9 r2 u r9 d9 u10 r9 d2 .4 L u .8 d
+l2 d4 r d r u r u r u d3 l6 u l u l
+u d3 r4 d6 l u4 r u7 r2 u2 r17 d r4 d17 l2 .4
+u r2 u16 l4 d .10 u2 l4 d2 .2 R u .8 d r2 d5
+l2 u l u l u l d3 r u d r6 u r u r
+u d3 l4 d6 l . u4 r u7 l2 u2 l17 d l5 d21 .10
+d9 l24 u r24 u12 l24 d .15 u2 l4 d2 R u2 l10 .5 l9
+u11 .30 d12 r19 d r2 d2 r11 d4 r u r u r d2 l3
+r4 u r d r u r u r d2 l3 r4 u r d r
+u r u r d2 l3 u4 l21 u2 l2 u2 r4 d r24 d4 r2
+d6 r10 u4 r2 u2 r4 R L U .8 r2 d6 l u r d
+r u r u r d2 l2 u r2 d l u r d r2 u2
+l4 u l u3 l3 d3 l5 u l8 u3 r6 d .14 R u .8
+d r2 d2 l6 d2 r4 l4 d2 r6 u r5 d4 r3 d r5 u2
+l8 u10 r2 d r3 d3 r5 d8 r

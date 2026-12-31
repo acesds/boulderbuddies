@@ -1,0 +1,58 @@
+# Tutorial 2: heads up! Boulders and gems fall when there's nothing under them,
+# and round things roll off each other and off brick walls. You need every gem, and
+# a falling boulder smashes a diamond, even if it only drops by one cell. So in a
+# stack, take the diamond before anything that holds it up.
+#  - the start cave: a diamond is worth three; one is tucked under a boulder
+#  - the cellar below it, and the dirt of the hall: stacks of boulders, diamonds and
+#    emeralds, each with a right order; loose boulders over the way along the bottom
+#  - the long tunnel: each boulder drops in behind you as you pass under it
+#  - the silo: reach for the dirt under it (action + direction) and the
+#    emeralds pour down into the hall, rolling off the brick
+#  - back along the bottom: a stack of emeralds to reach for one by one
+#  - the push corridor: push each boulder on until it drops into its hole
+#  - the diamond room: a falling boulder smashes a diamond. Take them from the
+#    side or from below. The one in the brick slot: step in under its boulder, reach
+#    down, and step out again
+#  - the pile: dig it apart so it collapses the way you want
+#  - the east side, through the gap below the push corridor: towers of
+#    emeralds under a boulder, some with a diamond on top, and heaps with a
+#    diamond inside. Take each from the side, never from underneath
+#  - the stack: unload it from the bottom. Reach for the emeralds, push the
+#    boulders away into the pit
+name  = Heads Up!
+name_de = Kopf einziehen!
+hint  = You need every gem, but falling boulders smash diamonds! Hold Shift/Fire and a direction to dig or collect without stepping in.
+hint_de = Du brauchst alle Edelsteine, aber fallende Felsbrocken zerschlagen Diamanten! Halte Shift/Feuer und eine Richtung: So gräbst du, ohne loszugehen.
+quota = 150
+
+map:
+########################################################
+# 12.......#...*...............#*#...o.#.....*.......*.#
+#   ....*..#.........*.........#*#...d.#.*.......*.....#
+#....*.....#...................#*#.*...#..o.......o....#
+#........*.#..o..o..o..o..o....#*#.....#..d...o...d...o#
+#.....  ...............................#..*...*...*...*#
+#..*.......#.................... ......#..*...*...*...*#
+#......*...#..o...o.....d....... ......#..*...*...*...*#
+#.o........#..d...d..o..o..           .#...............#
+#.d........#..*...o..o..*..           .#....*.......*..#
+############..###.d..d..o..     =     .#...o......o....#
+#.....o....#..#*#.*..*.....           .#...*......*....#
+#o....d..o.#..#*#....*....o           .#.**d**..**d**..#
+#o....o..o.#..#*#..o..o................#.=====..=====..#
+#d....*..d.............................#...............#
+#*....*....#...........................#...........*.*.#
+#..........#...........................#...............#
+###.####################################..o..o..o..o...#
+### o  * o  * o  *                   ..#..*..d..*..d...#
+##### ##### ### #####################..#..*..*..*..*...#
+#####################################.....*..*..*..*...#
+#....#o#......o....#...........=o=.....#..*..*..*..*...#
+#....#*#.....o*o...#........*..=.......#..............*#
+#....#o#....o*d*o..#...........=d=.....#...*....o......#
+#....#*#..=======..#..o...o....===.....#........o...*..#
+#....#o#...........#......d......o.....#*.......d......#
+#....#*#..............d................#......*........#
+#     ..................*........d.....#...............#
+#     #..X.............................#........*......#
+########################################################

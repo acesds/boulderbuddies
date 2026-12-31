@@ -1,0 +1,65 @@
+# Tutorial 9: shifting ground. Not everything is what it seems.
+#  - the hall by the start is full of ghost walls: you only see one once you
+#    bump into it. Feel your way through
+#  - in the next cave the ceiling is cracked, and the cracks drop boulders into
+#    the goo. Run between them
+#  - the field below has ceilings of quicksand. It looks a lot like dirt, but it's
+#    rippled and you can't dig it, and boulders are hidden in it: dig along underneath for the
+#    gems, and they come down behind you
+#  - east of it, a maze: earth paths through sand full of boulders. The way you
+#    came is shut behind you, so keep going. Left or right at the fork, both
+#    lead to the bottom. The gems show the way
+#  - the mill: the sand holds up a heap of boulders over a prism wall. Dig
+#    along on top of the wall without stopping, and the whole heap comes down
+#    through it as gems into the hall below. The prism wall only works for a
+#    while
+#  - the red key lies walled in beside the Glimmerbug's chamber, in the north
+#    east, by the ledge you get to from the field, or up the shaft from the hall
+#    and over the chimney. From the left, push the boulder onto the sand just as
+#    the Glimmerbug comes along the top: it sinks through and drops on its head,
+#    and the blast opens the wall. Missed? The next boulder of the stack drops
+#    onto the ledge
+#  - no luck with it? There's dynamite in the west of the field. Light it in
+#    the little pocket west of the key, and run
+#  - the red door is down by the exit
+name  = Shifting Ground
+name_de = Trügerischer Boden
+hint  = Quicksand looks like dirt with ripples, but you can't dig it. Boulders hide in some of it: dig along below, and they come down behind you!
+hint_de = Treibsand sieht aus wie gewellte Erde, aber du kommst nicht hindurch. Darin stecken Felsbrocken: Gräbst du darunter, stürzen sie hinter dir herab!
+quota = 80
+seed  = 4
+prism = 20
+
+map:
+################################################################
+#12  ?         ?     ####%%###%###%%##%#######......############
+#    ?         ?     #                   #####..#%#..........###
+#    ? *  ?    ?     #                   #####..#o#..........###
+# *  ???? ?    ? *   #                   #####..#o#..........###
+#??? ?    ? *  ????  #                   #####..#o#..........###
+#    ?    ???? ?     #                   ####.   o       .....##
+#    ?  * ?    ?     #                   ####.####:########.#.##
+#      ?? ?             *   *   *   *   *####..=r= ########.#.##
+#  *      ?  *    *  ## #~~##~~###~~#~~######.###          .#.##
+####################### #####################.### ======== ##.##
+##............................................### =******= ##.##
+##....*...........o.............*......o......### ======== ##.##
+##..OOOOOOOOO......OOOOO......OOOOOOOOOO....#####     L    ##.##
+##...*..*..*.......*.*.*......*..*..*..*....#################.##
+##............o......:......o..........O....##OOOOOOOOOOOOOO#.##
+##OOOOOO......OOOOOOOOOO..........OOOOOOOOOO##OOOOOOOOOOOOOO#.##
+##!*..*....O..*..*..*..*...O......*..*..*........*.OOOOOOOOO#.##
+##..:.....................................:.##OOOO.OOOOOOOOO#.##
+##.......:..........O.........:.............##O*..*.*..*..*O#.##
+##############################################O.OOOOOOOOOO.O#.##
+########################ooo*oooooooo*ooo######O.OOOOOOOOOO.O#.##
+########################oooooo*oo*oooooo######O*..*..d.*..*O#.##
+########################OOOOOOOOOOOOOOOO######OOOOOO.OOOOOOO#.##
+####################...........................*..*..OOOOOOO#.##
+####################.###$$$$$$$$$$$$$$$$######OOOOOOOOOOOOOO#.##
+####################.###                #####################.##
+####################.###                #####################.##
+######                                                        ##
+##X  R                                                        ##
+######    *     *                                 *     *     ##
+################################################################

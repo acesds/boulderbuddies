@@ -1,0 +1,64 @@
+# Pack 3, level 2: The Nutcrackers. Only dwarfs can crack nuts (there's not one loose rock for that), and
+# only buddies can open up the eight stores the nuts are locked up in. So you set the pace: open a store,
+# and eight dwarfs come running and crack it all. The more stores are open, the busier it gets, for
+# most of them hold monsters, too.
+#  - two hoppers: a stick of dynamite is the plug. Take it, and the nuts come pouring down the shaft
+#  - three stores with a bomb in the roof: push the rock along the ledge and down the chute
+#  - two stores with a brick in the wall, for a stick of dynamite
+#  - one store behind a red door: the stick of dynamite in the passage keeps the dwarfs out. Take it, and
+#    they come in
+#  - what they keep is in the one chest, in the cellar, and the top bar shows how much. Every dwarf
+#    on the screen who sees it robbed comes with his pickaxe
+#  - against the monsters: sticks of dynamite, and bombs on plugs of dirt over the tunnels
+#  - the red key also opens the passage under the cellar, where no furious dwarf can follow
+name    = The Nutcrackers
+name_de = Die Nussknacker
+hint    = Only dwarfs can crack nuts, but only you can open the nut stores. Keep them busy! The top bar shows when it's worth robbing their chest. Then run!
+hint_de = Nur Zwerge knacken Nüsse, aber nur du kannst die Nusslager öffnen. Gib ihnen zu tun! Oben siehst du, wann sich ihre Truhe lohnt. Dann lauf!
+quota   = 150
+dwarf_anger = 20
+termites = sideways
+
+map:
+########################################################################
+#        D                                 D                           #
+# 12 !............ ................ ................. ................ #
+# .......n..n..n.. .   o          . ..o...n..n..n..o. .          o   . #
+# ................ .###### #######. ................. .####### ######. #
+# .##############. .======@=======. ..##############. .=======@======. #
+# .#.T........T.#. .=.F.......F..=. ..#nnnnnnnnnnnn#. .=..T.......T.=. #
+# .#.n.n.h.n.n.n#. .=.n.n.h.n.n.n=. ..#=nnnnhnnnn=##. .=n.n.n.h.n.n.=. #
+# .#.#####.######. !=.=====.======.F..##=nnnnnnn=###.D.======.=====.=. #
+# .#............=. .=............=. ..###==nnn==####. .=............=. #
+# .#n.h.n.n.n.n.#.D!=n.n.n.h.n.n.=. ..#####=n=######. .=.n.n.h.n.n.n=. #
+# .##############. .==============. ..#####=n!        .==============. #
+# ................ ................ ..#####== ###.##. ................ #
+#                                                           T          #
+# . .......... ... .......!...@. ...........!..... .. o. .. ... ...... #
+# ...........*...n ................................ . ..n....*........ #
+# ..n.h.n......... . ...........*..... .............. ...............* #
+# ..#####@.......  ...*.......@.....* ..@.... .......T.....@*.n.h.n. . #
+# ....#........... .................................. ........#####... #
+#                      . .                    ..                # F    #
+# !!..*..*......o. .. ...######################... .. o...........*..o #
+# ................ .. ...#####            #####... .. ................ #
+# ...n.n.n..*...*. .. ...                      ..  .. ................ #
+#  ..#####. ...... .@ ...#####            #####... .. ..n.n.n. ...*... #
+#L.....#.... . ... .. ...#####   C        #####... .. ..#####.!...###. #
+# ......*...... ..  . .###############R##########. @  . ..#..  ...#r.* #
+# ................ .. .  R                    R  . .   d......... ###. #
+# ................ .. .##########################. !! ...........@.... #
+# ................ .. ............................ .. ................ #
+#        D  F              D                                 DT        #
+# ................ ................ ..   o          . ................ #
+# ..o.n...n....... ..o....n...n.... ..###### #######. ...n....n..o.... #
+# .##############. .##############. ..======@=======. .##############. #
+# .#nnnnnnnnnnnn#. .#.n.n.d.n.n.n#! ..=.N.......N..=. .#.F........F.#. #
+# .#=nnnnhnnnn=##. .#######.#####=. ..=.n.n.h.n.n.n=! .#n.n.n.h.n.n.#. #
+# .##=nnnnnnn=###. .R !..........=. !.=.=====.======. .######.#####.#. #
+# .###==nnn==####. .#######.#####=. ..=............=! .=............#. #
+# .#####=n=######. .#.n.h.n.n.h.n#. ..=n.n.n.h.n.n.=. .#.n.n.n.n.h.n#. #
+# .#####=n!        .##############. ..==============. .##############.L#
+# .#####== ###.##. ................ ................. .................#
+#                             T               D   F                ...X#
+########################################################################

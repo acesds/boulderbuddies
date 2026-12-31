@@ -1,0 +1,48 @@
+# Tutorial 8: slime time. The glowmoss on the ceiling drips. A drop burns whatever it
+# falls on, and walking into one burns too; the goo below swallows them.
+#  - two hills of dirt, left and right, each with a mossy spike of rock hanging down
+#    into it: the only way past is low down. Dig a tunnel, and the dirt above keeps
+#    you dry. Drops that land on a hill become moss and pile up
+#  - two mountains of rock, the other way round: climb over them. There's a lake of
+#    goo in each crater. No moss hangs over their shoulders and the islets in the
+#    lakes, so those are the places to rest
+#  - the rain hall in the middle, the widest stretch of rain. Two bare rocks hang
+#    from its ceiling: it's dry under them, and gems lie on the pillars there
+#  - it rains everywhere else, all the way down to the goo: wait where it's dry, and
+#    go when the way is clear
+#  - each hill holds a diamond, emeralds and nuts, with a boulder over each nut: reach
+#    for the dirt between them from beside it. Don't dig away the bottom of a hill:
+#    gems that fall into the goo are gone. More gems lie on the mountains
+#  - the red key is on the far side; the red door is back where you started,
+#    with the yellow key behind it; the yellow door is on the far side again...
+#    Every key means another run through the rain, but the tunnels stay
+#  - behind the blue door, a shaft leads up to the exit, with the last four emeralds
+name      = Slime Time
+name_de   = Schleimalarm
+hint      = Drops from the moss burn! Dig under the spikes, climb over the mountains, and rest where no moss hangs above you.
+hint_de   = Die Tropfen vom Moos brennen! Grab dich unter den Zapfen durch, klettere über die Berge und ruh dich aus, wo kein Moos über dir hängt.
+quota     = 44
+seed      = 5
+moss_grow = drip
+drip_time = 4
+
+map:
+##############################################################################################################
+###########################################################################################################X##
+########################mm#####m##m##m##m###mm###m####mm####m###mm###m##m##m##m#####mm##################### ##
+##########m############m  mm    mm    mm      m#m ###m  m### m#m      mm    mm    mm  m############m####### ##
+########## mm#########m                        m  ##m    m##  m                        m#########mm ####### ##
+##########   m#######m                            ##      ##                            m#######m   #######*##
+##########    #######        *#    dd    #*       ##      ##       *#    dd    #*        #######    #######*##
+##########    m#####m       *##~~~~##~~~~##*       #      #       *##~~~~##~~~~##*       m#####m    #######.##
+##########     #####        ################                      ################        #####     #######.##
+##########     m###m        ################                      ################        m###m     #######*##
+##########     .m#m.        ################                      ################        .m#m.     #######*##
+##########    .. m ..       ################                      ################       .. m ..    #######.##
+##########   ..o...o..      ################      d*      *d      ################      ..o...o..   #######.##
+##########   .*..*..*.      ################      ##      ##      ################      .*..*..*.   #######.##
+##########   ..n.d.n..      ################      ##      ##      ################      ..n.d.n..   ####### ##
+##########   ..*...*..      ################      ##      ##      ################      ..*...*..   ####### ##
+#b G y R12    .......       ################      ##      ##      ################       .......     rY g B ##
+##########~~~~~~~~~~~~~~~~~~################~~~~~~##~~~~~~##~~~~~~################~~~~~~~~~~~~~~~~~~##########
+##############################################################################################################

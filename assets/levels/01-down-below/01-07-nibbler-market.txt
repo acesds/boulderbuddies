@@ -1,0 +1,69 @@
+# Pack 1, level 7: Nibbler Market. Five market lanes, one over another, each with a
+# stall of gems at both ends, and a walkway two high over each lane with loose goods
+# (emeralds) lying on it. Eighteen Nibblers: one penned in the middle of every lane
+# (out only through two holes up to its walkway), one in each of the ten shafts, two
+# in the square at the bottom and one on the top walkway. The shafts run from each
+# walkway down through the lane to the walkway below, staggered; their Nibblers run
+# up and down them and out onto the walkways, drop through the holes by the lanes'
+# ends into the stalls and eat them bare.
+#  - the shutters: by each of those holes a boulder on the walkway; push it in and it
+#    drops into the lane in front of the stall, shutting it
+#  - the stalls' backs are dirt: once they're shut, dig in from the side passages
+#  - the strongrooms: four bedrock boxes in the square, each behind a door (red,
+#    yellow, green, blue) with two diamonds inside. The keys lie in four of the
+#    Nibbler pens: drop in through a pen's hole, past its Nibbler, to fetch one
+#  - the hunt: a boulder by every shaft top (it crushes a Nibbler on the way down, or
+#    cracks the nut at the bottom into an emerald), a boulder by each pen hole, and
+#    six bombs by shaft tops. Every Nibbler killed leaves three diamonds and four
+#    emeralds, if the blast and the other Nibblers leave them
+#  - the side passages zigzag down a level at a time, dirt between
+#  - the exit, in the square at the bottom
+# Quota 100: the stalls hold 50, the goods 15, the nuts 8, the strongrooms 24, so
+# even saving everything you need a Nibbler, and more for every stall lost.
+name        = Nibbler Market
+name_de     = Nibbler-Markt
+hint        = Shut the stalls before the Nibblers eat them bare, then hunt: every Nibbler you kill leaves diamonds. The keys are in the pens.
+hint_de     = Schließ die Stände, bevor die Nibbler sie leer fressen, dann jag sie: Jeder erlegte hinterlässt Diamanten. Die Schlüssel liegen in den Gehegen.
+quota       = 100
+seed        = 1
+surprise    = * */ddd/* *
+
+map:
+########################################################################
+#12                                                         N          #
+#       o  * @ o   *       *     o    o                 o @    o       #
+# ##### ###### ################# ###### ################# ###### #####.#
+# . *d*                        o  N g   o                        *d* ..#
+# ############N##########################################N############.#
+# ############ ########################################## ############.#
+#                                                                      #
+#       o     n        @ o       o    o     * o @   *    n  *  o       #
+#.##### ################ ####### ###### ####### ################ ##### #
+#.. *d*                        o  N b   o                        *d* . #
+#.######################N######################N###################### #
+#.###################### ###################### ###################### #
+#                                                                      #
+#       o  * @ o   *    n  *     o    o        n        o @    o       #
+# ##### ###### ################# ###### ################# ###### #####.#
+# . *d*                        o  N y   o                        *d* ..#
+# ############N##########################################N############.#
+# ############ ########################################## ############.#
+#                                                                      #
+#       o     n          o       o    o     * o     *    n  *  o       #
+#.##### ################ ####### ###### ####### ################ ##### #
+#.. *d*                        o  N     o                        *d* . #
+#.######################N######################N###################### #
+#.###################### ###################### ###################### #
+#                                                                      #
+#       o  *   o   *    n  *     o    o        n        o      o       #
+# ##### ###### ################# ###### ################# ###### #####.#
+# . *d*                        o  N r   o                        *d* ..#
+# ############N##########################################N############.#
+#                   N                             N                    #
+#                                                                      #
+#         ######         ######           ######         ######        #
+#         R dd##         Y dd##           G dd##         B dd##        #
+#         ######         ######           ######         ######        #
+#                                                                      #
+#                                                                     X#
+########################################################################

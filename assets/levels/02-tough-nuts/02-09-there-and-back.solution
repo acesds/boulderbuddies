@@ -1,0 +1,22 @@
+# Down the west, looting; the bottom, floors 4 and 3 east; the red key and the fuse. Vault 4
+# (yellow), up and across on floor 2, down to vault 3 (green), back across to vault 2 (blue),
+# across on floor 1 to the last vault, over the yard and out.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+d l2 d l9 d l2 u2 l8 d2 r2 d2 r13 d6 r u r2
+u2 l13 d6 l5 r4 d r11 d5 l12 d5 r9 d2 r3 d5 l10 u3
+l5 d r d2 r17 d2 l d l u l2 d5 r d5 l2 d
+l d u r2 d u2 l11 d l d3 l d r5 u r2 d
+r d2 r6 d5 u r3 d4 l4 u l2 d l u3 d2 l3 d
+l4 u2 l2 u22 r u6 r12 u16 l u8 r u4 r10 d r4 d19
+l d2 r d31 r3 d r8 d l d3 r3 u r u5 l14 u9
+r12 d2 u2 r3 d2 r d u6 l16 u4 r3 u2 r u3 l7 r13
+d l d u r2 d r d4 l d l3 u3 l2 u r d
+r5 u5 l3 d l4 d3 l d2 r2 d2 l2 u l3 u5 r2 d
+r3 d r d r3 d2 r3 d3 l13 d12 r d r3 l2 L u
+l2 u3 r u r2 . r u d r2 u l d r3 . u8
+r3 u2 r u10 l u9 l24 d2 l2 d l3 d l5 d2 l6 d11
+r4 . r u d r2 u l d l3 . u8 l3 u5 r2 u4
+r14 u . u . r . d2 r7 d r2 d2 r d2 r3 .
+r u d r2 u l d r3 . u8 r3 u9 l24 d3 l3 d2
+l3 . l u l d l u d l2 . u8 l3 u4 r12 d
+r3 d r3 . r

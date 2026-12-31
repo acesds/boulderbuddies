@@ -1,0 +1,57 @@
+# Tutorial 3: into the mine. Nuts can't be collected: drop a boulder on one and
+# it cracks into an emerald. Boulders can be pushed sideways, one at a time, into
+# empty cave. And the first creepy crawly: a Glimmerbug. Don't touch it, but crush
+# it and it bursts into gems. And a prism wall: drop a boulder on it and it starts
+# to shimmer. While it shimmers, anything that falls through comes out changed: a
+# boulder becomes an emerald.
+#  - the ledges: push each boulder off its ledge onto the nut below. On the long
+#    ledge, dig the dirt out of its way first; on the third, push the nut into the
+#    pit first and the boulder after it
+#  - the gallery: a low tunnel with pits in its floor. Push each boulder on until
+#    it drops into a pit and cracks the nut there; the red key is at the end.
+#    Come back along the dirt below for the emeralds
+#  - behind the red door, the presses: push each boulder off its pillar onto the
+#    nut beside it. The yellow key is shut in behind a boulder: push it into the pit
+#  - the lift shaft: a Glimmerbug runs up and down. Push the boulder into the
+#    hole on top and step back
+#  - behind the yellow door, the gem mill: push the boulders into the holes one
+#    after the other, and hurry: the prism only shimmers for a while. Then dig into
+#    the hall below for the emeralds
+name  = Into the Mine
+name_de = Ab in die Mine
+hint  = Drop a boulder on a nut to crack it. Push boulders sideways. Don't touch the Glimmerbug: crush it and it bursts into gems.
+hint_de = Brocken knacken Nüsse, wenn sie darauf fallen. Schieb sie seitwärts. Berühr den Glimmerkäfer nicht: Zerquetscht zerplatzt er zu Edelsteinen.
+quota = 60
+prism = 25
+
+map:
+############################################################
+#12   ...    ..  *      ..  .. ...  *....   ....   .... d .#
+#    .*..     .....    ...*..   ....   ....   ...*   ....  #
+# ..   .   #         #        ## ###########################
+#..     o .# o  .    # o  n   #  o    o   o   o    r #######
+#. ######  ########  ####### ####### ### #### #### # #######
+#...    . .#.......  #.....# ##  .. n.  n.   n    n.  .    #
+#..*.  .. .#. .. .   ..*...# ##.....#...#....#....#........#
+#....   . .#..  ..   #.....# ##. *   ..   . *  .   .  ..  .#
+#.....  .n.#.d..  .n.#.. ..# ..                           .#
+#################################R##########################
+#             *                        #   ..      .o ##   #
+#.. o ... o .... o ... o .... o .......#  .. ##### #.L.#   #
+#.... ..... .... ....... .... .........# .*  #...# #. .#   #
+#....n ....n ...n. .....n....n ..... ..#     #*..# #. .# * #
+#. # # . # # . ##. . # .#. # # . # d . .  .. ....# #. .#   #
+# #######*.   ..   ..   ..   ..   ..   # .   #.d.# #. .#   #
+# #y  o ..   ..   ..   .. * ..   ..   .#  .  #####  #. ..  #
+# ## ####   ..   ..   ..   ..   ..   ..# ..    .   #####   #
+################################################Y###########
+#     ..   ..  .   ..     .  ..  .   ..   ..  .    ..      #
+#       o  o  o  o  o  o  o  o  o  o  o  o  o  o           #
+#......## ## ## ## ## ## ## ## ## ## ## ## ## ## ###.......#
+#. * ..#                                           #.......#
+#......#$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$#.......#
+#.. ...#                                           #. .*. .#
+#.......                                           ........#
+#..X...#                                           #.......#
+#......#...........................................#.......#
+############################################################

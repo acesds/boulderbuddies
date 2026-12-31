@@ -1,0 +1,40 @@
+# West: the lid and the breach; east: the lid; the blue key at the foot, through the blue door,
+# the yellow key, the east kernel and the green key. Out again to wait for the moss, both emerald
+# rings, in by the west breach with a stick, the west kernel, the heart, the fuse and out at the top.
+# Boulder Buddies solution: one character per tick, see src/sim/replay.h
+d4 l5 d l u l4 d l3 d2 l2 d l d l3 d3 l2
+d2 l d l5 d4 l2 d3 r d r4 l3 d8 r3 l3 d4 l
+.30 u2 r u10 r u l u l u10 r u r u r u
+r u r6 u r3 u r u r7 d r u r3 d r16 d
+r4 d r3 d3 r2 d r d r d r d r2 d r4 d5
+r2 d r3 d6 r d3 l3 u4 l2 u l u2 l3 r3 d r2
+d r d2 l d l d2 r d r d3 l d6 l3 d6 l3
+d l3 d l4 d l5 d l d l2 d l5 d3 l2 . l3
+. u l2 u3 r11 u r3 u r3 u r2 u r2 u r3 u3
+r2 u2 r u r u2 r3 u l4 . l4 d l d l d
+l d l d l2 d l2 d l6 d l6 r4 u r4 u r3
+u r2 u r4 u2 l u2 r l3 . u2 r d u2 r u5
+d u r u l2 u2 l u d l2 d3 r d4 l2 d l3
+u r5 u4 r u l3 d l u l u l d l4 u2 d3
+u3 r4 u4 l2 u l2 d r4 d7 r5 d8 r2 . r10 . r
+u r u2 r3 u17 r2 d2 l6 .251 r2 u2 l9 d8 r u4 d
+l d3 r u3 d l d2 r u2 d l u d2 r u r
+d3 l u3 l u2 l u2 l u l u l u l u l
+u l u l2 u l u2 d l d l u l u2 d l
+d l u l u l d r d u l r d r4 d r3
+d r2 d r d r d r d r d r d r d2 r
+d3 r d2 r u r u d2 r l u3 l u3 l u l
+u3 r9 u3 l6 r3 d r3 d2 u7 l u l3 u l2 u3 l15
+u l16 d u l6 d l d l d l d l2 d l2 d2
+l d l d2 l d l5 d2 r9 d3 r2 u3 d r2 u r
+u2 r u2 d r d l d u2 r d l u r3 u r
+u2 d r d r u r u2 d r d r u r u r
+d r u d l2 d l4 d l3 d l2 d l d l d
+l d l u d2 l u d2 l u d3 l u l u d5
+l d2 l u2 d r u r u r d l d2 l3 r u3
+r u2 r3 u5 l10 d15 l d l d3 r2 u d2 r14 * l4
+.20 r8 d r d r2 d r3 d u2 l5 u6 l u4 l u3
+l d4 l2 d2 r d u5 l2 u l u r u3 d r d
+r7 d2 l d2 u l r4 u r d2 r u3 l3 u8 r u
+r2 u2 r2 d7 l5 d8 . d2 l2 . r . r4 u l .2
+d r R .4 u l3 u2 . u10 r7 u17 r6 . r2
